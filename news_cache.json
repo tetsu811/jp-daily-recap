@@ -1,64 +1,19 @@
 {
-  "機械": [],
-  "銀行": [
-    {
-      "title": "メガバンク組の転職ドミノ 「自社OB一覧」が開く異業種への道",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tQWZQcTh4RjU0NklsZUUxc0FuYUpNYW04TUtYaFNWN2xVaHFvUDRkWTFhMHRQTXFwUTNJdEstM2hVb0FCT0VtTTJBU0JnbE84OENXY2ozRHhBSHJESlE1TXVRWVBJUmpfN1g1cA?oc=5",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "配当年5万円「銀行株で年4回配当を受け取れる」30歳女性が3年持つ高配当銘柄",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SOFpXUWZmdUhNTGwwTXJ1SWZaTlRKSS0wLThobU8tZGUzclJucU51NHZtTXU0NXpxc1V6bjdzMFBaUE4yblBuQ1JhSUE?oc=5",
-      "date": "2026-11-29"
-    }
-  ],
-  "エネルギー資源": [
-    {
-      "title": "石油製品とは 原油から精製、ナフサは1割",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NDZpNU1MNkFQc0cyczVtTjI4RzlWaG52b1ZQTGJpbk1vcFJpRTgxd1VnOW83aTh0LThXTllmbFp3eFVoc1MyczBSZ2o0Y25TYk5USkowcnJaenRzRjhzbFV3MGE0M0N6ejlGVg?oc=5",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "「まるで代理人」原油・LNGの販路開く日本 脱・化石燃料はどこへ：朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tMEpWWXJIdXVBUHNZNnhnOW9NSXFGaEY2TzRJSllnaVRKUHFBbGxDS20xRjJyQzFkMEZF?oc=5",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "世界の原油価格が落ち着き、ベトナム国内は次回調整期も続落予想",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zT01wbU00anJ1bHFjZXl1ckJYMVFQLXBYdUhVcGg4bWFOSUx4UGZHdUs3bm1TSWFRbzlKYWZHcEVvNC0wRWtGa2cxSkRxbEpyTUgzX2RnVVRSQzlKVW9XTnVyc0NPLTVQOXltbU5aMHJIdG0t?oc=5",
-      "date": "2026-11-29"
-    }
-  ],
-  "鉄鋼・非鉄": [],
-  "電機・精密": [
-    {
-      "title": "傷だらけの半導体株に「底打ち説」浮上｜池田伸太郎",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PQm5MM3F3VWsyZmFpajAzQ0xqVnV3eXlDOFJIelp2cUp6LXB1T0F1VGcxLUhESXkzU0N6QzVLOTgzbDdGYkplcnBnWFIwTWlMZEE?oc=5",
-      "date": "2026-11-29"
-    }
-  ],
-  "電気・ガス": [],
-  "建設・資材": [],
+  "エネルギー資源": [],
   "商社・卸売": [],
-  "医薬品": [],
+  "鉄鋼・非鉄": [],
+  "建設・資材": [],
+  "銀行": [],
+  "電機・精密": [],
+  "電気・ガス": [],
+  "機械": [],
   "素材・化学": [],
-  "食品": [],
+  "医薬品": [],
   "金融(除く銀行)": [],
-  "小売": [],
-  "自動車・輸送機": [
-    {
-      "title": "中国で「日本車離れ」が止まらない。広州モーターショーで見えたトヨタ・日産・ホンダの次の一手（浦上早苗） - エキスパート",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFlGSzd5bzM2ZlRPYVlmWXNfZUlPZTBuS2hPX1o2c25LekpZbTBnSl81czVaYTJrMmVOcHRzc1FZVWFkMWk4c1A2dVdmZmhXWGpfRzF1VTV1MTZyWEZCY0JGMU5lNVdLU0VObWpEUlBwX1lVaDdzNjhhTjZCQmNMQjI3bHZBMFd1?oc=5",
-      "date": "2026-11-29"
-    }
-  ],
+  "食品": [],
+  "不動産": [],
+  "自動車・輸送機": [],
+  "運輸・物流": [],
   "情報通信・サービスその他": [],
-  "不動産": [
-    {
-      "title": "【ＲＥＩＴ高配当利回り】ランキング (11月27日現在)",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIcDVmMnBLYW5mcTRPR0RZX3BHNzJFZ2RvcTRfYXR2dVA5dENRTjhxQnlad0tQWkg3Z2Z5eDA3ekN4bGNRV2Y0b1k4dTE0M1lFeXR5RzMwbVBvcFh2ZUlzQQ?oc=5",
-      "date": "2026-11-29"
-    }
-  ],
-  "運輸・物流": []
+  "小売": []
 }
