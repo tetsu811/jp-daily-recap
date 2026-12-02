@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T11:54:13.881716+00:00",
+  "checked_at": "2026-12-02T11:01:06.820826+00:00",
   "source": "https://www.jpx.co.jp/english/listing/stocks/delisted/",
   "delisted": {
     "2388.T": {
@@ -751,6 +751,11 @@
       "date": "2026-12-23",
       "name": "Future Corporation",
       "reason": "MBO(TOB,Share consolidation)"
+    },
+    "7743.T": {
+      "date": "2026-12-21",
+      "name": "SEED CO.,LTD.",
+      "reason": "Acquisition by another company(TOB,Share consolidation)"
     }
   }
 }
