@@ -1,21 +1,6 @@
 {
-  "情報通信・サービスその他": [
-    {
-      "title": "手間いらずについて、光通信(株)は保有割合が増加したと報告 [変更報告書No.8]",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94dE5UcmNkd2VHMWdSODhsdlJqLTJYZkptMkJqTTd3WFdIekZ5Tng3RU9UUVRLZDRhYndnN01aZlRWSHNkajFtVDYyb2lQRmdfRm9XRVNXOE5GN2dYa1g2dQ?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "ＳＳＨＤについて、光通信(株)は保有割合が5％を超えたと報告 [大量保有報告書]",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yZXgtRnJJLV9MLWlSRnN6Y0tkaElaVTlCUzJxWXM5ODZadVh5QVBiMWItbGd2VFlWVDMwSDFVbEh2cVptWGo2TTNoZEZyR0pFWHc?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "配当年3万6000円「年間配当100万円を目指して全額再投資」37歳男性が持つ通信株",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4Q1ZQVUZLU1FzSjZwSm9tLWowaWdtblJFZTQ3eVRBWklPRlVBOGwwc2U2Z3JPWm5CVnBKeGYzQzkxbmZDSWd1bmRtRVU?oc=5",
-      "date": "2026-12-08"
-    }
-  ],
+  "運輸・物流": [],
+  "食品": [],
   "素材・化学": [
     {
       "title": "三井化学(株)【MITUY】：株価・株式情報",
@@ -23,17 +8,78 @@
       "date": "2026-12-09"
     }
   ],
-  "金融(除く銀行)": [
+  "情報通信・サービスその他": [
     {
-      "title": "BMOがカナダの保険株トップ候補を指定、買い場到来と指摘 - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTENtS01obVNUZUpLb2tFVWt5aVotYWRNNHV6ZEVzNFpRR0YwQmZFbkQwUk9PSmJYck1PQXlyUUwydGMzNmc1VEZHSDFkbTFwZ1l1c01wcXNkTXUyY1d6N0I0aVlKTFNubGdOY05NUkI?oc=5",
+      "title": "ハンモックについて、光通信(株)は保有割合が増加したと報告 [変更報告書No.10]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGbDhjUkhLMlZybDctcG5ENndHVkdxYVdma0ZaSUM3eVF3LUZreHpMek5QdE9oQVFycWtvNlcwM1c1QWpsRzg3N1Z5N0dDeFJmekE?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "プロディについて、光通信(株)は保有割合が5％を超えたと報告 [大量保有報告書]",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RWTNZSWFMclRsbXpMTjNQN0lobTV5V05IUDFvb3hQWThKVEhMSU95UDFVYzNYWFhraFV6R3NsLTFKaWxVeFNDdEZwVXBHYTVJNU9ONHFmSDJ0QWRrQXNVSXpn?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "手間いらずについて、光通信(株)は保有割合が増加したと報告 [変更報告書No.8]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94dE5UcmNkd2VHMWdSODhsdlJqLTJYZkptMkJqTTd3WFdIekZ5Tng3RU9UUVRLZDRhYndnN01aZlRWSHNkajFtVDYyb2lQRmdfRm9XRVNXOE5GN2dYa1g2dQ?oc=5",
       "date": "2026-12-08"
+    }
+  ],
+  "建設・資材": [
+    {
+      "title": "矢作建設5年債：東海地方のゼネコン、コベナンツ付きでデビュー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SWXBFMEdwczY5MWhqQnV5Q3p2UnhNMUdEN0NRbHRNLVdNQ2xqTXZsaHV3SlAyVGZFZFVJN2NSTWZmbjE5aUN4X3J2REg?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "長野と東京の2拠点体制で生まれた「人が第一」の先進ゼネコン",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UV3U2UjhoUjVIQmQycnAyWm55MDJNUWdwQmRPQVhLcXpZNTBBRmtxcWZkUlZRaUlEVzNUS1pwOTYzeHRPVFp4NkFZNWs?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "ゼネコン「経営耐久度」ワーストランキング【電気通信工事80社】ワースト2位は加藤電気工業所、1位は？通信インフラを担い活況も4割弱の会社は経営体力ダウン",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oZHAwRDNoQWtFcG5NSGt4bkttUXRWYTJ3YkxrUWVIZ0xycTRZNnJscnRVbmluUUg5Skg2VEhRZTlGMEFvNjJFWGdTZkw?oc=5",
+      "date": "2026-12-09"
+    }
+  ],
+  "小売": [
+    {
+      "title": "日本各地の匠の技術による伝統的工芸品が集合 百貨店で「この道ひとすじ日本の伝統展」始まる【岡山】",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFRTU1NnY3WGpfLVNPUTVuMl9Jb2F5UWhZSDF5Z3RISWtLRkVob05IWjlXQVNUMVVkR0UxU25ZaVF2RENPalZfMDFpRnRkVkd6MjNFOG1nMUxmZw?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "スイッチ！ ナゴヤ百貨店ニュース 冬 2026/12/08 OA",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzcTNkcmpfTlQ4WHlRNTlVVXBKZG8yRXJzYkpBOGs2YWhHc0RiMjI0aUstT0pnN3JMeHVDaVA3NDJJRWszLWJrZnlnNmt3bkZ3a2JyZVF5OWlpOXVITExrSU9DLW04QVBZdFpMcE9Pd2I?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "北海道・さっぽろ東急百貨店で12月10日より開催！グッドデザイン賞受賞アイテムが集う期間限定POPUPストア",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KeFpkbl9JUXp3ejMtQ21FSnZUUnJ5RXpHZUdMZThRbHJOYUdkVnI5S1NmcU02T2R1Ui1UZDJ5N2Nxa0dLMG1IaTdtakh5cEF4MFVv?oc=5",
+      "date": "2026-12-09"
+    }
+  ],
+  "不動産": [
+    {
+      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "正念場のREIT、指数6年半ぶり安値 賃料上昇打ち消す金利高",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbXdOUTdsczl1dlNmT0h6MVJ0a1RvdHhQX1FlNVRVWDhqMk96d2tRSmFORWd4dllSM3Y5aWVMMnVBLW1EM3pkcng1RDVPYmV1cnBqcGJhWUlXUl9mSE56TGRHSUppaEJxWG9nNQ?oc=5",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "東証REIT指数先物：9日清算値＝25ポイント高、1638ポイント",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qRW1YOHJQZDJrYlNuNGJqdXBIRWxKQTBCSUx6WkpmLXJTV0xLRFFnMEV0TWczandjdk43dFdJSUQzVHcweXlTekJmd04xMU02dXRqYnZIOWJFMXA4M296R0RB?oc=5",
+      "date": "2026-12-09"
     }
   ],
   "機械": [
     {
-      "title": "工作機械の独自業界地図 トップ走る日本を中国が猛追、伏兵はインド",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IWk5RcmVrOEhwNzlIZHY2RWxNX2JEZkQ3bnpXOGQzcHhSYVoxa3VtRVY1ZlpDeHp5ck9OcGphRl9jRE9xZ0YtZVRNS3N4VUNtMkRGY1JXeUJhVGZtcmhOT3psTlRsRzVJbVZRSQ?oc=5",
+      "title": "工作機械受注11月46%増 AI特需の陰で航空向け伸長、「半導体超え」も",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSXlTSHVhYWdRNXFRcWt0VGJxaDBBaDdMNlduT2E2T1NVRk5mNjN2OWUzQk9qRFpWT0NkUXRDVUh0X2VLSGVMck1YV0JBUHYzeS1qWndNazhodEF3WlRGaTM3dDhaZTRXTTBjYw?oc=5",
       "date": "2026-12-09"
     },
     {
@@ -47,71 +93,6 @@
       "date": "2026-12-08"
     }
   ],
-  "銀行": [
-    {
-      "title": "３メガバンク、ＡＴＭ共用化頓挫 みずほ合流見送り、流通系と連携",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTnFwYXZsUzM5cGVWXzR0SWZYcHh0Q2FjdFBiNElNWDBfRzhJY0VVLTViak0yWDYxNklNeGxPbnBXYjRDR2dPVFFNcmVFUk5uakp6UUJmNmU5Q2EwUHdiVVBhMTBMTlN3dGNDVmZWVmZsYVNpVUZkUzhXdU9kVHNnaTRLeG9xOHJt?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "12/08：VNインデックス2日続落、MCHストップ安と銀行株安",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzcThfc2NEWmxsRkhHU3BOd1BrREdMXy15dmxHUW1nRFZLaXRxWjJzTFByWTJYMmszSWFKaUoyeUdJeHJlOG1Gamd6V2VZOEVRY0FmUkVmUTFveGljSmd3MEdSMUV1dw?oc=5",
-      "date": "2026-12-08"
-    }
-  ],
-  "建設・資材": [
-    {
-      "title": "ゼネコン「経営耐久度」ワーストランキング【電気通信工事80社】ワースト2位は加藤電気工業所、1位は？通信インフラを担い活況も4割弱の会社は経営体力ダウン",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oZHAwRDNoQWtFcG5NSGt4bkttUXRWYTJ3YkxrUWVIZ0xycTRZNnJscnRVbmluUUg5Skg2VEhRZTlGMEFvNjJFWGdTZkw?oc=5",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "JPモルガン・チェース・アンド・カンパニーが選ぶ欧州インフラ・建設株トップ銘柄2027 - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53Zk50X0F4cG53dXVldkN3eGlHbFUtR2xHLXUxUEtUZzQ4ek1rRWVYT3EtZjBOanM1Wkp4MkRManNlZjJ4cW85anFiWUwtaGJJTEx4NFhyQVdXOEJoSUxUenVoR1lEODNkc05kdzNVQ2M?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "FTSE 100、小売・住宅建設株の下落で続落 - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HRTF4TDZ6eldPTjRhcE16VkRhNHF5SDU4TW9YQmViTlQ1VDlQLVBGZ0ctUWFtS2gxUldZbkx5bmw4QWlnOUpqVkFYUld2M1U0X1NvQmdtVUdDdF9vMzM0WmRHUTRJd2QtWklvR2JlQ3k?oc=5",
-      "date": "2026-12-08"
-    }
-  ],
-  "鉄鋼・非鉄": [
-    {
-      "title": "本日の【業種】騰落ランキング ＝ 大引け 【上昇トップ】非鉄金属 【下落トップ】空運業 [15:35](株探ニュース)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRS05Z1lBdkR1NWZLTUpsVEI1ay1NWHVjYjBZcTZ0dlNqNmFpU2dLLWhuVkVfcEpMc1ZaNGczZWJZTkk1Mnl1czJnVjNEdDBIVEdkak9ITWJXMk9fbUxUYUhnUHA0OGdzRUJuWTFXOTFwbzF5VV94R3BOOGlpVzN3TVpEb2dGZkE?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "本日の【業種】騰落ランキング ＝ 大引け 【上昇トップ】非鉄金属 【下落トップ】空運業 [15:35]",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15bnFja0pnRy1QenFXaGJEMlg4cXdTUTNMNnlQSldmX0NINXUtd3ZzVGc1cFgyRjRyYXh1Q3ZDQmNGT2xuT201Z3BIaTZZY0U5U3c?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "東証業種別ランキング：非鉄金属が上昇率トップ",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWV9wZkJVRnpaSlc5QlJLSnF3UE94SUhNUGFraFpnN3BIYkJRQzZvSW9sR2FmblFQRHR6THFoUVQ5WXZ2WTkyWlY5MHlmZGlaS2V4QVN6Q1pRX0VrR1Q3SDhfbHBWdWR3OTJfUl9wZndTcEMzbDJkdFhlZ1E5NmNtQkRiQlNLeVBDaFdQa9IBjAFBVV95cUxNWV9wZkJVRnpaSlc5QlJLSnF3UE94SUhNUGFraFpnN3BIYkJRQzZvSW9sR2FmblFQRHR6THFoUVQ5WXZ2WTkyWlY5MHlmZGlaS2V4QVN6Q1pRX0VrR1Q3SDhfbHBWdWR3OTJfUl9wZndTcEMzbDJkdFhlZ1E5NmNtQkRiQlNLeVBDaFdQaw?oc=5",
-      "date": "2026-12-08"
-    }
-  ],
-  "電機・精密": [
-    {
-      "title": "AI関連ETFの下落率、最大37%に 半導体株の変動性がナスダックを大きく上回る",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pM1lBV0xNRG9JSW5rMkplS25KWDIyUnkteTExbG14OWFoQTZVcXptUl9MMEkxbElUQXJ5a0s5dWp5UkVjRWVoMXM5U0Naak1QSmdTYkVmclliX1pnQm9KR1VQVVg2MW1xRFFHTWpVd2p2ZmdP?oc=5",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "東京株式（大引け）＝３８８円高、朝安後は半導体株中心に切り返し高値引け",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhQ1JfWnc5Q1d1V1hrVmM3bDRsYklOamdPNlFOT2NSaW9laDNrUENQSTEyanpocmFHbUp5SlJmTFpvelY0Nllrc0dvQlVPMHQyM0o5UzRfbC1ENHQ1YVJxNA?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "【これからの見通し】 ＦＯＭＣ前で様子見ムード、米１０年債入札と半導体株を注視",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VTFhscnhjX2JRV1JybEtvV3JpRTZDUEFVTEZJazQ2Znl3R2d0RTF5NmVmY3dqMUtXeXhRMlFZLVZ1YXBzTlgwdg?oc=5",
-      "date": "2026-12-08"
-    }
-  ],
-  "自動車・輸送機": [],
-  "医薬品": [],
   "電気・ガス": [
     {
       "title": "【JPIセミナー】中部電力（株）「40人規模の研究所が挑んだDX実現への挫折と再挑戦」1月13日(水)＜東京開催",
@@ -119,63 +100,108 @@
       "date": "2026-12-09"
     }
   ],
+  "金融(除く銀行)": [
+    {
+      "title": "BMOがカナダの保険株トップ候補を指定、買い場到来と指摘 - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTENtS01obVNUZUpLb2tFVWt5aVotYWRNNHV6ZEVzNFpRR0YwQmZFbkQwUk9PSmJYck1PQXlyUUwydGMzNmc1VEZHSDFkbTFwZ1l1c01wcXNkTXUyY1d6N0I0aVlKTFNubGdOY05NUkI?oc=5",
+      "date": "2026-12-08"
+    }
+  ],
+  "医薬品": [],
   "商社・卸売": [
+    {
+      "title": "総合商社 「稼ぎ方」の大転換【朝活Online】",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFZkNQUlFmdVJ4dFZ5MHZTNVFZbnVhc1duVUNqaUNqbHdNUFF2RWMzajFaUUZGUTJyN3Zhc1pxX3QwTnBJU0hUTGt3NlZiWm1WeVQ4QmtEVkVLTUk0bzV2VGxVQ2JqdHpucWc?oc=5",
+      "date": "2026-12-09"
+    },
     {
       "title": "「十勝の食の総合商社」へ 帯広地方卸売市場が食肉参入 10カ月で売上25億円",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKYWRwVHloallCWEpSYWp2RkxmbWVuTzVBd0ZwUWc3a2ZXZ09fZV9CUWtLVk5Hd1AxbEVKcklFUTdwYm83SWJqbTN2N2FDcHpSTEl4THNad2Y5UQ?oc=5",
       "date": "2026-12-08"
     },
     {
-      "title": "「十勝の食の総合商社」へ 帯広地方卸売市場が食肉参入 10カ月で売上25億円",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rZUZ5eUdsX1hCb2NaRHBuNVFrZWgzVU16Y2hMd29KTTJyVGlVWWNPTHQ5QmU1X0xRbk5tU3QtTXhkSjRYYlVhQlBoSQ?oc=5",
-      "date": "2026-12-08"
-    }
-  ],
-  "運輸・物流": [],
-  "不動産": [
-    {
-      "title": "正念場のREIT、指数6年半ぶり安値 賃料上昇打ち消す金利高",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbXdOUTdsczl1dlNmT0h6MVJ0a1RvdHhQX1FlNVRVWDhqMk96d2tRSmFORWd4dllSM3Y5aWVMMnVBLW1EM3pkcng1RDVPYmV1cnBqcGJhWUlXUl9mSE56TGRHSUppaEJxWG9nNQ?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "韓国JR Global REITの株主連帯、構造調整専門家のハ・ジョンス元UAMCO副社長を取締役候補に推薦",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTC1ZMmxGdkM1MmxoN3JaYU1NN2pxLWdUbkIyMUQtcXpKYy1MRlRhMTRXSW96bi1SdGJMN0ZYeVdQZnNpTE5Zakh4ZldndFBKMHZHZ0dYa1VGMGlKbkZEVGlkUGt5Z3FaOXpIckJxUVc5MzZa?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "上場インデックスファンドＪリート（東証ＲＥＩＴ指数）偶数月決算型[2552]：ＥＴＦの収益分配のお知らせ 2026年12月8日(適時開示) ：日経会社情報DIGITAL",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeW5Fc05vU21TYWp1U3I2M2djeF9PRkpmaERabjZLS1ZRSzdFOUhseWtaR2dMTEVWVjJtemdmd2RzQWJydXJzYzJGUmpoTFpXVUV6SFFRT3JmWE5YbnktUmxFQzE4ckxsYWJYb2hJdTNXczZUODNTamhwUEhtZ3pWMGVZeFJpdjhNTkdkRlExVkg1OFJhNi04czM3REZCeEhwNXVGNG1Fd0hkSTNmUnFjM2V6cl9lM1F5bUFNTHd5WFQ2OTMxT3dqaklfM1U?oc=5",
-      "date": "2026-12-08"
-    }
-  ],
-  "小売": [
-    {
-      "title": "街角景気2カ月連続悪化 免税新制度で百貨店売上減",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWN6NzV0UlI1NUR6eHdCX0JHQmVDT2ZjeC1pZG1nb1RubDZpd0pfZkR4Vl9hU01oQ0xFZHhBLXNld1FMNWx0bWx0d3ZzNDlRSUowa1QwYVl2MkQyZWpMMWJ6a0VsU29XZkdDTklySUE2ZlhwS2xZTUlmLW0tdTBHOEdfLUoxTWhkSzNSZm9wREI?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "ホエイが主役のカフェが12月18日オープン！近鉄百貨店四日市店「YOROKOBA CAFE IN(よろこば カフェ イン)」",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8tVVdvbFNrVS0wTF9NcUlYLWhzSEZlRUU5dVRpVWxMZE1ZaGRlYTREdTNuOThrblVTeW1SX2ZJY3ZRdG1KN1E?oc=5",
+      "title": "金利上昇時代の総合商社 時間を価値に変える経営【深読みリサーチ】",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1alA5RThsazJXaGlJU3MxMHFqUWJXbkZMNThDMU14VkxZUENFRDljRUdKOFNFVXZYUHhOSEdLUGJXSVJiNUhSaVhPRHJjbnNxeDhJcDNZa1hheVgwRzlJYUNR?oc=5",
       "date": "2026-12-09"
     }
   ],
-  "食品": [],
+  "電機・精密": [
+    {
+      "title": "午前の日経平均は反落、半導体株下落で ＦＯＭＣ前で様子見も",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWhRTnBib1ctYlFSVEJRNEFCTHRETmZiVmk5ZVNCdk9yODJsWUtkYS1zQU5mczk2THBxbG5DNjNpSV9aVElyQTBsdkhQOGhZUHlvUWNUOHJlMnA4Y2FvcUpJRHhMZnpMcDZjVkV4eGNQanAyWVZLQ1MwRjFZLUZYejAtVkl6dw?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "〔東京株式〕反落＝AI・半導体株に売り（9日前場）☆差替（時事通信）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiek1kQ2RhVGdXbDhXYWc2SUZLeTc0Ml9PazJZYzBteGlvU3NQRlA3YmV1S3RHS2U5dEotNWlqVktTS0ZyLTlERTBNVjVUa0hoa3BzWUlsOTFWaUlReUtYV0ZmU1pMSHZmYUFZczhIUnJNT3NuREZnMi1LdTE0Zk0?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "日経平均、反落で始まる 米半導体株安で",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13RkNBbkpZS2ZvTE9scV92bUpqUmNKOFZyZ1BCYlRNM3U4QU55TFVkWWRVZl9XdW9MQzNSdzR1dldmZDE0cHlJS1FZdXBGRlJSeVpGbGt6SWtONFJPVUFRT09UenpYSFlzRXV2ZQ?oc=5",
+      "date": "2026-12-09"
+    }
+  ],
+  "自動車・輸送機": [
+    {
+      "title": "トヨタ・日産・ホンダが部品共通化へ、「潰れる下請け」と「生き残る下請け」の決定的な違いとは？ | サプライチェーン難問山積",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KelVHWGg3a3FiMWZ3QXNWT056Q3dNbXFzNFBjRXlIRlRYMDl1cm9QR21xOV9jRnQtQXloUGRMQ1ZySWoyRkVWc1pHY2I?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "三菱自動車(株)【7211】：株価・株式情報（夜間PTS含む）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4ybWFrOE9EaUF5ck1tTlRYbXRKR2lTWGNLVi1ZeUZuekpKYkJwQ1lSbnVLNWtqay1ENnBEQVM4TFF3N1lRU2E5RGNjZG5OU0oyZlE?oc=5",
+      "date": "2026-12-09"
+    }
+  ],
   "エネルギー資源": [
     {
-      "title": "原油先物4日続落、供給過剰懸念がホルムズ海峡の輸送リスク上回る",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGT0RvUVdvRGlWdklSdi1pbDlNd2J3RDBLLTBXdUJNQzBfYUlNNktkMlZqRk8xOFk2VUJEekEyTjFfV0tGS1pBazJqeG5Pa0xXX0xkQ3h6dFhnREFOV3J3bTRIeWYyMy1UYkxyTTZ5eHNHS1BMY3ZYSjMxTVdEZGc?oc=5",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "反発、中国原油輸入量はイラン戦争前の水準を回復＝ＮＹ原油概況",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91blFFSmRLRUxWZjJncU1nd3VpVkw5M2FvbzZlQ1JnUk1iOTlieVZqQXJFRXRPN0pmcGx4czJ5U045TVdPVDhUVw?oc=5",
+      "title": "原油先物が上昇に転じる、中東の航行リスク見極め 米在庫増は重し",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kNlJIT1RHa1NhTWEzT1RxSjhxcjkxRVJ4UjZWOVZBXy03NVRDZjdzXzcxQkZUcE1Xd1VESkJyU3o1Y2lGb1BiTnRlYzRtcC1zSnlmWVBhZERuTklLS05sbG9lcUk5YVZ5Y2xNNGFaNUtsR2hWTDdIMTZKbExrTzA?oc=5",
       "date": "2026-12-09"
     },
     {
-      "title": "米封鎖でイランは近く原油販売不能に 高官ら予測",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjM2MzhHWVVhRDVScGc2WXE1Q3BWNzBWc2ZNTWdkdXFLa0VRZmhGQmhKSFJPc0k4SlBiWkRxY1hib0FIYThoV2tOOGdFRVBYa1E4bmJVMm1EWWJxLUphazFHdU1MVDB1MFRqTzRQM3d1WnViX2dWbnJjZkM1SEFKZW5DT3dkVG1QS0tCMG01TDdEZ2F3ZzM2MnJOUmdtVWU5aEpiblR0UlpnN001NGt1cC1VcmJwdw?oc=5",
+      "title": "ＮＹ原油 時間外取引 小幅プラス圏",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0yQkJ4ejhuNjFDYWQtOFRPcnhVeGtpMWZRNEdCOEpENEQ3ZEdsWUM2cFg3NjFzYmpNZHk0b3E2WHZHbkZxcmk0VA?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "原油先物は小幅安、米原油・燃料在庫増が重し（ロイター）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43NE1zOGZMTzJnYjR0dGRPOGpuYmJ4TXZVakxlUy1vSkZxSkcyNWZuUFptQzdHTFl5eHg4alJyX2pkZnJnYW5RR09lZS1YZUhoUjgxZzN6d1RMYmhSZXg3NFR5N0ttNm14RndVeDNwdElDcHpxcFZ1dW9FTGtHSVE?oc=5",
+      "date": "2026-12-09"
+    }
+  ],
+  "鉄鋼・非鉄": [
+    {
+      "title": "韓国・現代製鉄が12%急騰…低PBRの鉄鋼株、底入れ論で一斉反発",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wRGZZbnltWFNiSkdiRFFqQVV1Z0g4Z0JUZnUtSXFpZTVZQk9EZ191bjd6ZkhxcmlDNUgySU5pSm9OdC1kT2lXV0dURnJhV0taa0poMjRmNTMwQ1FUdXpnVkEyNGgtcUtNTTNGMlpuM1BsSDZC?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "東証業種別ランキング：非鉄金属が上昇率トップ",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yUGV3dVZtbWlEVmxRVjdYM3B4T21JYzlXUktPN2tISldRVWtLUlpRNjhlWGZBaklINHp1TU5fTm1od2tCRU9LUzdnUV9QQU1McnhPSTNyNDVYWGRYWlBabQ?oc=5",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "本日の【業種】騰落ランキング ＝ 前引け 【上昇トップ】その他製品 【下落トップ】非鉄金属 [11:31](株探ニュース)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMC1zUkZmM3ZqcVlvSE9ic25naXV3azBKRFVOZ3ZEdDlQNzJpaFR0c1lncVJCR0tOMW1WTERQd21qSzR1SHJ3bHU2SDNGZ0dRR1QyZ19ESFdKTkN1X29pcnpmdlRIOGU3UGRuYWs0ZE9FZTVRX25mODdKdUxaWDMxeUQwNThDblU?oc=5",
+      "date": "2026-12-09"
+    }
+  ],
+  "銀行": [
+    {
+      "title": "銀行株の今後の見通し｜2027年も利上げは追い風？買い時と注目銘柄",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FcWR5bzdMRHE3SVhxU0U4eDBwSDhLLWF5bDdFQktZTjVpZHBTM1NYT0htMGVXb2p5R25POXFQb1o0STEtSjg5TVNVdWg5WnpVR0Vzak9Xaw?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "新NISAで2024年1月に買ったゆうちょ銀行株はいま2倍超に。年1回の配当は3回で1万8300円、特定口座なら？(LIMO)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2JHaUR4bjFyM3ZvbXVoY24xSzhxdm9hYVRMeFE4U3MzUnJEZU9jcUxfQU9VN0hMYTVIdDVMTDFCekN6MVFiLTFRUjRjOWNhelBOdnpnR1FpMHdRcVZXZzNKbGNrZzVxZVVKYl8wM3VheU1IR3h5NUo3OV9JVXhKcEVQSFdTekU?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "【先進事例】メガバンクはなぜClaudeを選ぶ？金融AIの成否を分ける「業務再設計」の鍵 ｜FinTech Journal",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PMnBXbmc2VjJNelFBS0RLOGM5NEZ3RGtydTVNZ2QyWThvbUtDT2hJZDloRXlsV3RLRVdCampseHRKR1VwQTN3Q1V2TVlEWWJLd2Z3?oc=5",
       "date": "2026-12-09"
     }
   ]
