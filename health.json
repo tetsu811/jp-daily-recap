@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T16:43:51.625495+09:00",
+  "checked_at": "2026-12-10T09:11:06.936868+09:00",
   "expected_session": "2026-12-09",
   "status": "ok",
   "expected": 458,
@@ -469,7 +469,7 @@
   },
   "sources": {
     "Yahoo Finance": 460,
-    "Kabutan": 1
+    "cache": 1
   },
   "details": {
     "2502.T": {
@@ -565,7 +565,7 @@
     },
     "2229.T": {
       "date": "2026-12-09",
-      "source": "Kabutan",
+      "source": "Yahoo Finance",
       "status": "ok",
       "bars": 160,
       "errors": []
@@ -3680,7 +3680,7 @@
     },
     "^N225": {
       "date": "2026-12-09",
-      "source": "Yahoo Finance",
+      "source": "cache",
       "status": "ok",
       "bars": 160,
       "errors": []
