@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T00:10:39.804401+00:00",
+  "checked_at": "2026-12-11T00:17:53.542273+00:00",
   "source": "https://www.jpx.co.jp/english/listing/stocks/delisted/",
   "delisted": {
     "2388.T": {
@@ -756,6 +756,16 @@
       "date": "2026-12-21",
       "name": "SEED CO.,LTD.",
       "reason": "Acquisition by another company(TOB,Share consolidation)"
+    },
+    "4420.T": {
+      "date": "2027-01-04",
+      "name": "eSOL Co.,Ltd.",
+      "reason": "MBO(TOB,Share consolidation)"
+    },
+    "3297.T": {
+      "date": "2026-12-30",
+      "name": "Toubujyuhan Co.,Ltd.",
+      "reason": "Acquisition by another company(TOB,Acquisition by a demand for share, etc. cash-out)"
     }
   }
 }
