@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T00:17:53.542273+00:00",
+  "checked_at": "2026-12-12T00:35:58.079383+00:00",
   "source": "https://www.jpx.co.jp/english/listing/stocks/delisted/",
   "delisted": {
     "2388.T": {
@@ -766,6 +766,11 @@
       "date": "2026-12-30",
       "name": "Toubujyuhan Co.,Ltd.",
       "reason": "Acquisition by another company(TOB,Acquisition by a demand for share, etc. cash-out)"
+    },
+    "4413.T": {
+      "date": "2027-01-06",
+      "name": "baudroie,inc.",
+      "reason": "MBO(TOB,Share consolidation)"
     }
   }
 }
