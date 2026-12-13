@@ -1,20 +1,36 @@
 {
+  "自動車・輸送機": [],
   "医薬品": [
+    {
+      "title": "中外製薬(株)【CHGCY】：株価・株式情報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCVnA4UjRCanhXVlZnUHJHU3c5ekpPdGpZTjd5QmYtdnQyd2Y1NzNJX1FpVjZFZ09zYjRTSzlzSlU2a0lNdksySUxhaU9WMFp0?oc=5",
+      "date": "2026-12-13"
+    },
     {
       "title": "アステラス製薬株が最高値圏 「特許の崖」後の成長力に評価交錯",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWS1veUJhVHhRaU9GWnd1QWpIRHZ5TGc1WXhlZGtETHlpV0cyNWFqbGs0eV9vVlFNeExCMk5kbkpwdWdwbTNHeVBiTkhhYlE4em8zU0ZMQ0oxWXdOcENBLW84R3pfbW9HWlFXSXktcUpWazhva0k3QXV0MDlxSWpSMWF5ZDlIVmU3SEJLVVJ2TlBIdmRiVWZYME5NR2RRRzFRMktz?oc=5",
       "date": "2026-12-12"
     }
   ],
-  "食品": [],
-  "情報通信・サービスその他": [],
   "不動産": [
     {
       "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
       "date": "2026-12-13"
+    },
+    {
+      "title": "【ＲＥＩＴ高配当利回り】ランキング (12月11日現在)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mR0dNT19KUTZXdGZpVTFLUk9Bel94QjlCc3lvOV9qVW52OS1wYXdOQ3o3elNzNm16ZDBOQnhJX3FqQ2R2Zm5rMUw3Zl9TUEkzQ2RhcHZFVHl0VFdQa0Mtbw?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "【ＲＥＩＴ高配当利回り】ランキング (12月11日現在)(株探ニュース)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGxUb0ZvUTZJZWNvN2JuOE1zR2dSenhKeGdBdXN2eFBaZUJ0dnNRemdXSi10Nm12SnZ4SlhjTGx0WjBYSGRnNnNEMDNScW44cVdyLV9RX3NHMHFUWUhMNGJfRzBlTW4tcUgySWhjRjltc181TUU2VXZoZ1ZBc0RsdHRkM0JSd28?oc=5",
+      "date": "2026-12-13"
     }
   ],
+  "食品": [],
+  "情報通信・サービスその他": [],
   "運輸・物流": [
     {
       "title": "東日本旅客鉄道(株)【EJPRY】：株価・株式情報",
@@ -22,7 +38,13 @@
       "date": "2026-12-13"
     }
   ],
+  "電気・ガス": [],
   "建設・資材": [
+    {
+      "title": "ホテル建設工事は未契約、インフラ整備もまだ…大手ゼネコンと有名建築家も関わる巨大事業の行方",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU3Y0NnJKRGtmQjVMQ1Vsei1MUHpnUDRuTVJUOXJ3SThIQUVNMlFuWVZELXlJVHI5bDZQb2RFVVJRVmpuUTVSYUUyckZqSlpQTjlfd1R3?oc=5",
+      "date": "2026-12-13"
+    },
     {
       "title": "ゼネコン・不動産 建設費高騰の呪縛",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aaXhSVldlb016akdfd1QyeG9JQXJMcE9OZ292Q2ZCR1Q3WVJSMlk0NEJvY2l2UFhxMkppR3VmbWYxZ1p2d1VBcXR5eGM1N09Oa0tNMl9HaXI?oc=5",
@@ -34,32 +56,54 @@
       "date": "2026-12-12"
     }
   ],
-  "電気・ガス": [],
-  "自動車・輸送機": [
+  "金融(除く銀行)": [],
+  "商社・卸売": [
     {
-      "title": "【トヨタ・日産・マツダ・光岡】自動車メーカーのロゴに隠された創業者の思いと企業の歩み",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IVFZUU3lVeTlvdGdNZXRLQ2ZWeWtzbkhYaFhjbHhEWW16SmZrQ0VrVUk4Z1JZdl91OEhhNE90LUlvckRIb3NmMlB2UTdHWkhjaC1QU04wWGQ?oc=5",
+      "title": "名門女子校から東大→大手総合商社で年収1500万円→“年収も地位も捨てて”ライバーに転身した女性が語る、エリート育ちの苦悩（文春オンライン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9manZUWTBQaXhJeDB6dzRUaDJ3WHV2MUhrZnFDYWUtREduLWFxdmRoNXF3R0dqcHpDRHZOYjBTVmtpQzNwdGhkdHdSMUhQSks4ODlnc2VJVG9jdWZsdUNUR3QtWU5GMTNNZmx2dVp4TkhMLXdfSDlVMkJYRVhVaVE?oc=5",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "名門女子校から東大→大手総合商社で年収1500万円→“年収も地位も捨てて”ライバーに転身した女性が語る、エリート育ちの苦悩 (文春オンライン)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaEdRZUZXZDF6MkwzYkVFQ2tEd29CbkVNYmktSWZwbFhCVUZTTHZTS2ptRWg2SThzdHV0bVJSOGQxWnZHNmZQTF9JYlp0dWNjRkVHY2dSRnRJYUIyOVREcTFXZlY4MkdTM3hhZUFyWmZkVU56UmNxekV4X1lNcFo4d3VlYzREMDExb1laMFNn?oc=5",
       "date": "2026-12-12"
     }
   ],
-  "金融(除く銀行)": [],
-  "素材・化学": [],
   "機械": [],
+  "素材・化学": [],
+  "エネルギー資源": [
+    {
+      "title": "原油相場、10ドル超下落か 来年は供給増も中東次第（時事通信）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ga1dselZrSTVmMk1kTmRvVHRLcEh1MFNLTFhUU0RsU2dIQXkyU0V4a0hTaVpiTi1iV2hYandhb1htbDUyVXExM0FER2tYenBQT2NVekhxSXF2cTZVVE1XTzk1V1lHdnRMLXhpSkg1VURCTV83NHZmX2dvby11RTA?oc=5",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "米原油先物75ドル台に急落、中東の緊張緩和観測で 航空株は軒並み高",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVXZaSlZiR2hlZVU5bm5yNURBR1FSRVdLTEZ6VHpWeXlGTlhWcmpSVHBVZ3BEYkdwWGVHandaZjdEdU5hTnp0RXUzWmNvSnpPdHZNRlhpbkJqTGdHS3oyaVlNbmtDY1pwMmF4bQ?oc=5",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "WTI原油先物1バレル75ドル台 約4か月ぶり水準に下落 | NHKニュース | 原油価格、中東、イスラエル",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wS0hiR25CWWd5X2VDaVNCakdaOFdBRUYwYkw2UmZUVHZlX19qSVVyNThEM2xZdncxMlBZaE1mMURhbjFIWEVDUjJZWTBIOG1sS1pLcEtfdjQxa0xDbWlj?oc=5",
+      "date": "2026-12-12"
+    }
+  ],
+  "鉄鋼・非鉄": [],
   "小売": [
     {
-      "title": "カリークリスマス！ 東武宇都宮百貨店に「カレーマニア」厳選の15店舗出店",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9heVNROFg5d0N4WkloamhRZDBhaWdGSW83ZWlCTUl2cnpBV2tRMHhwSFl1QlJTTGJJbElaWjNZOEdMaWlkWjYtUW5VclRMQnlUa1d3SDNZbGk0ZW8?oc=5",
-      "date": "2026-12-12"
+      "title": "百貨店の売上2〜3割を支える外商顧客を怒らせたら？「覚悟はしといてくださいね？」の恐怖（ウォーカープラス）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZWDRsVEFQNm9NRy1yZUJLcnhBenFuaDJfTG95cUd5QnFxVmJ2UFpmeVV6bjlrN2dXM1o2Tzgwbkw0TDdyVDBtV3hhM0JSaFBhRmd5NWNoOWh5SnBmbXRWRGRGRXlxa1V2Q0VHLWQ3eExXOTdqMlplNFo5MEJheVU?oc=5",
+      "date": "2026-12-13"
     },
     {
-      "title": "【京王百貨店 新宿店】各団体のグッズがそろうほか、日替わりでゲストによるトークショー＆イベントを実施「大プロレス展 夢のオールスター戦」",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9kTkh4aGZKNVJNRHBUV3ZBZ0I2RFM2ZzZDclNEVjdERDFvbFpwSzFIdUNEdkpxbHdKNFlrWWw5T2hncnc?oc=5",
-      "date": "2026-12-12"
+      "title": "東武宇都宮百貨店の新キャラ「とわらぶちゃん」 どっとこちゃんとデパート探索！",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENVFWQ25oMmdYNTdTamtkcUgycGhYRUVJN1Jja280Wk9qZmNITVdHS2twV3VCdkQ4aGpDNEQ3LWRpTWh2cmtpM0xCaS1OVHRoTDRpb1FSVzg2UFk?oc=5",
+      "date": "2026-12-13"
     },
     {
-      "title": "草津市の百貨店で販売 高校生が開発「発酵塩サブレ」（BBCびわ湖放送）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUVVxZW1SUDNxUjRROTM0U2swakJaRzZneWsxTTVFTW4wNzYwOUQ5cFZFMzJicUpCbzZGVW0tWTRmR0FtRHJOQUswREltTzZsaTJJeHh3SGJ5U0doMS1XNVJqVXE3emF6cXVBUU5jTV9HTkJWVUpfcy1qd1JKamc?oc=5",
-      "date": "2026-12-12"
+      "title": "１００年前の竣工時から飾られてきた門松 札幌の老舗百貨店で“商売繁盛”願って",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTdnVXcVgwaGFqS0NqMnlDbmJQT210Tzg5SWZXTXpleDVOREZBWGJUbGc5SDRrd1M0NDlPbnBSX21ZNG1fMmtObndIX0Y3TkkyY0ZwTnJDYnFHUQ?oc=5",
+      "date": "2026-12-13"
     }
   ],
   "電機・精密": [
@@ -79,35 +123,21 @@
       "date": "2026-12-12"
     }
   ],
-  "エネルギー資源": [
+  "銀行": [
     {
-      "title": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "【27年の原油相場】「80ドル台前半」予測も中東情勢で乱高下、供給が回復しても再備蓄需要で価格低下は緩やかに",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDdkNneW9wR29NemRDVFlHbmIyWmFpbTJiUHZtM2xtRWt5X0QxU0FjVTRnSWlNRzFTeWpqUlZVWmxGRVRNbUwzWUFia2I?oc=5",
+      "title": "米銀行株が弱気相場入り、株式と景気に危険信号－AIや利上げ懸念",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uV2tRZ19uTERSbnhnd0owMkVpQXlKY2FDU2FiZ0hVVkRfYmthMFFvWWdZMllDQThZMzZqdk1RQUd2NUZ3aEt2c0RWUHhkLVpDV0dBUXNjQUpNTmFibExzZkRPaVh3c1hHLTlJdXczNzR1MjF5eGxZ?oc=5",
       "date": "2026-12-13"
     },
     {
-      "title": "原油相場、10ドル超下落か 来年は供給増も中東次第（時事通信）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ga1dselZrSTVmMk1kTmRvVHRLcEh1MFNLTFhUU0RsU2dIQXkyU0V4a0hTaVpiTi1iV2hYandhb1htbDUyVXExM0FER2tYenBQT2NVekhxSXF2cTZVVE1XTzk1V1lHdnRMLXhpSkg1VURCTV83NHZmX2dvby11RTA?oc=5",
+      "title": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wbGxGZm9ZR2llemJDNzUyTDVFWVRyX1U0VnZqMnBPU3phSEliVzlpempjZWlWT0kzNV84MVhSQWxRTzBtOUR2UmZ0TnNZb1VhME5wUDJ5SzB3VU00aFhN?oc=5",
       "date": "2026-12-13"
-    }
-  ],
-  "鉄鋼・非鉄": [],
-  "商社・卸売": [
-    {
-      "title": "名門女子校から東大→大手総合商社で年収1500万円→“年収も地位も捨てて”ライバーに転身した女性が語る、エリート育ちの苦悩（文春オンライン）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9manZUWTBQaXhJeDB6dzRUaDJ3WHV2MUhrZnFDYWUtREduLWFxdmRoNXF3R0dqcHpDRHZOYjBTVmtpQzNwdGhkdHdSMUhQSks4ODlnc2VJVG9jdWZsdUNUR3QtWU5GMTNNZmx2dVp4TkhMLXdfSDlVMkJYRVhVaVE?oc=5",
-      "date": "2026-12-12"
     },
     {
-      "title": "[写真](6ページ目)名門女子校から東大→大手総合商社で年収1500万円→“年収も地位も捨てて”ライバーに転身した女性が語る、エリート育ちの苦悩",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xNG10M3ZoTW02LVRJb0tTWTJtVzU5VnJESnpqNnFqbUwwSXVjZUpnYTJSY0V0V2FOdHB4TVBJa3ZDbXB0MnBIN1N5eXlLZGNpZF8yUFhScw?oc=5",
+      "title": "タカ派FRB・AI投資の変調・銀行株低迷・円安161円後半…年末相場を揺るがす4つのリスク",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15M0lBZ084X0Y4N2NiTFVzMW81cXFOX2s2WXEtbXc2Nm9DZlVPSnVDbkJMYTl2eWxUNE9hVW0xT1JSMVZsV2tYdlZ1a0hGaG5mTkJ4NW0za1hSUQ?oc=5",
       "date": "2026-12-12"
     }
-  ],
-  "銀行": []
+  ]
 }
