@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T03:45:14.076584+00:00",
+  "checked_at": "2026-12-16T02:58:52.541688+00:00",
   "source": "https://www.jpx.co.jp/english/listing/stocks/delisted/",
   "delisted": {
     "2388.T": {
@@ -771,6 +771,16 @@
       "date": "2027-01-06",
       "name": "baudroie,inc.",
       "reason": "MBO(TOB,Share consolidation)"
+    },
+    "5029.T": {
+      "date": "2027-01-15",
+      "name": "circlace Inc",
+      "reason": "Acquisition by another company(TOB,Acquisition by a demand for share, etc. cash-out)"
+    },
+    "4320.T": {
+      "date": "2027-01-13",
+      "name": "CE Holdings Co.,Ltd.",
+      "reason": "Acquisition by another company(TOB,Share consolidation)"
     }
   }
 }
