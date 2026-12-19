@@ -1,4 +1,5 @@
 {
+  "医薬品": [],
   "情報通信・サービスその他": [
     {
       "title": "光通信(株)の保有銘柄一覧",
@@ -11,16 +12,26 @@
       "date": "2026-12-18"
     }
   ],
-  "自動車・輸送機": [
+  "商社・卸売": [
     {
-      "title": "【画像】 トヨタ、日産、ホンダ、三菱：電動車両の充電器設置などを共同で推進",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lemRhU1F6S3dPUXNfdGxLOGUtZHZwNFF2VEtMdDJIRDVUSzFNMXBsdk1acUd6RTJwbms0akU5U3NTVUVFUGdzQUpHdDVGbXpUaUlraEZB?oc=5",
+      "title": "日経商社株トップ10指数ETFが上場 5大商社が構成比9割",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HZ2NWcUl2NzQ5U2JjZmRaSWgwcnVmeS1QZVRobVBvYUhEZFlWUzJWVUtEQmpic2p4MkRHRUthTTdDdWFvejdJVzd3dnhnaWtrQ1plN0ZmUmJjZlY5dXZMLURORWZHS0xiemI3cw?oc=5",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "「商社株指数」連動も…ETFの新規上場が過去最多",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TN1hmZWR4ZnBCSXJmLWlZYzV1NV9hNjhvUzQ4V3pEYXg1M0Rsem0ydjVmeVlzbzFFVkRpVFdtbjhUZFNsRFc0dnFkb0xsOG52alJjZTBldC1xTnZRTnZFTHh3?oc=5",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "バフェット氏死去、日本の投資家が追悼－商社株投資の功績は今後も フォトギャラリー | TBS CROSS DIG with Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTBlSkxNRHh0dmVTdXlza1M0b3NnWFkweTZieEtmcE9YV3BlWjg3YnJ5OTIyY1pzLVVPbTJOVV9qZGVXa21OblJCT05SNld1TDhJZ0ZiWVhEcG9sVGljN3NQZ25QYzYtcmdZamRraktnbks3N1FaOGNKQ0Vrb2psUHNQaFVmZzQ?oc=5",
       "date": "2026-12-18"
     }
   ],
   "電機・精密": [
     {
-      "title": "米国株式市場＝3日続伸、半導体株は買い一服 マイクロンの需要懸念受け",
+      "title": "米国株式市場＝3日続伸、半導体株は買い一服 マイクロンの需要懸念受け | ロイター",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN0lfTE4xY25sRm9VbHdSX3RSTG03bzJIejZ1bFhNa2lBeFNoWXN0UkZhYUM1Y1BwUnVwd3QtbEhxMW44Y3JqQkZ4VHZjYlJBT2RCQzlfYWtRNjRrRGJobXluTWl5SExRMWpNWnBfckVSMW5GZTRKVWNQaTFnQWprcGxVVjdxTllGdlpBZ1BWRHM?oc=5",
       "date": "2026-12-19"
     },
@@ -30,25 +41,8 @@
       "date": "2026-12-19"
     },
     {
-      "title": "半導体株に底入れの足音？～中期チャートで見る反発候補12銘柄",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4d2xHNW4xTlA5V05OU2NYSld0N0QzYU41a3A1OVEwNVRIOVB2TmFoZkRndlZEbkV6VWJjTm85WVFJNG91dVNrWndqLXJXN1hwdkhyQ0w5OFV4VlAtUkhkZFVzeVA5SHFMcFBfX0xQSHFDX2lqX2pTbXBxM3Rac1E?oc=5",
-      "date": "2026-12-18"
-    }
-  ],
-  "エネルギー資源": [
-    {
-      "title": "【原油ウォッチ】タンカー炎上、サウジの石油施設に相次ぐ攻撃…それでも原油価格が4カ月ぶり安値をつけた理由(1/3)",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qUjBKdEdKNlp5dVBDMEpwZnhka1lqOGdnZ3BHTDNXZTQzcFBxdTQ2TWdZOTZ3SE1Xc253NWMwNWRMeXZKNnpCdEJGRUlmODZqLW1sMXVR?oc=5",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "原油は０．３２％安＝ＮＹ原油終値",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yYlNhNjdjcUhOWVlfeVB1ZGJPZUR2bjlwdm00ZWVrOTJBbGo3Z1M1ZDVMWU9lNXhVWUFMTDZIcDFNNWoxN1Qtbg?oc=5",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "NY原油・金相場（18日）－原油が4日ぶりに反落 金も反落(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaURGSnE5S29JeDhpUXEwSnltamZXUzlqc0h5U0VnSHdQOS1SM25Cb0hFcmU1UlU4SjV6MmpYT19OcVVVdDZrcXlpVU13S3pNMGpLX01pS3I5ZnBEWWY3XzZVTGpnTXBZSFZ1aE9ZdEJmc2hDQ2xFTXJhcmY4b1M5UnpkbWQza1E?oc=5",
+      "title": "米国株式市場＝3日続伸、半導体株は買い一服 マイクロンの需要懸念受け",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZVC1hb0V6VWswYWNJbHRhLWdUZ3AtY0VFSEtjUDVIOHJwU2lMVzhGLTF2dmR5RWZ3akMwRUlRZldjbWk4WVUwYllqWFA4enFaYmFoVS1Idnpndw?oc=5",
       "date": "2026-12-19"
     }
   ],
@@ -66,49 +60,38 @@
       "date": "2026-12-18"
     },
     {
+      "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
+      "date": "2026-12-19"
+    },
+    {
       "title": "台湾：ミャンマー軍の兵器製造を支える工作機械の輸出を制限すべき",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YLXVZZUpOa0JCblU0UEVjSWxWS0R6LUluV0lfbjNrQVNaT05nUy1pREV5c1pXajZRMUdfZjFZcXBXZXlKVzIzLWxOdW9wQXNYb0o4cVVCRXpoUHZxekVtZw?oc=5",
       "date": "2026-12-18"
-    },
-    {
-      "title": "工作機械、付加価値高める トーヨーエイテック（広島市南区）の岡野寛範社長",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDSGc1eGQ3anZQSmI0ZjQzYkx5ZU5wQXk1ZkhzbDIwUlF1YUpQdUlNMURNVmhyeDN0azNheWlKY2lrVUR6enhTaU5nbUhZazhsb1U3S3Q3RlVadw?oc=5",
-      "date": "2026-12-19"
     }
   ],
-  "医薬品": [
+  "自動車・輸送機": [],
+  "エネルギー資源": [
     {
-      "title": "香港前引け：4日ぶり反発、銀行株・医薬品株に買い(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSXpHNTVfanFReWRTZjJQbVcyeXpKU2E4cEZyd0xLdjhudnNUU29KSllzaGk0a203OE9WcHRJc3NaRkt0UU43ZmxISXA4WTBSZnpDTkkxX0pCZlA5OHhnaE9GSkpGTnY3TXZNMDZzSmQ3S19Pb3BBNVN2VkNwYnl2NVZTeVFkQ2c?oc=5",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "CSPC製薬株が本日上昇した理由とは - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1feml6YVZxeDJyV3hRRFNRek04ODhFWjJTVFpnQkNGTXcyQ25VcWMwRk5ybU9wcFFxLVRkQXNVSGo1NC02TU9CTVpjTXBTUmdJU0NuaTA5ajRqbUZWRWoyT0RBaHR2elBXN2lETkNFdTFtdVBXNEJF?oc=5",
-      "date": "2026-12-18"
-    }
-  ],
-  "商社・卸売": [
-    {
-      "title": "ＡｍｏｖａＥＴＦ 日経商社株トップ１０[717A]の市場価格は「日経会社情報DIGITAL」。",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90ZTl6Y1JPelMwNXZybGp2YVVMSWVWLVlQSEtDTFlzdk9VYzZGTFRZU05BT3ZBQ25oa19ZLVd6N3hUX1JkYTNySExvSE9hWWw1QURWNGFJV1k5d0Z2cXZqSmdwNjgxUQ?oc=5",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Amova ETF 日経商社株トップ10【717A】：株価・株式情報（夜間PTS含む）",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5UTBGV0JzX0dfb1poVTdYbmtTYU9LQW9VdGhiQ0lwTl9saTBJT0ttc2tiT0lBUkUxTmQ5UjFGS2pxNVA4X3JzYVJHOTRBOC1uU2c?oc=5",
+      "title": "【原油ウォッチ】タンカー炎上、サウジの石油施設に相次ぐ攻撃…それでも原油価格が4カ月ぶり安値をつけた理由(1/3)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qUjBKdEdKNlp5dVBDMEpwZnhka1lqOGdnZ3BHTDNXZTQzcFBxdTQ2TWdZOTZ3SE1Xc253NWMwNWRMeXZKNnpCdEJGRUlmODZqLW1sMXVR?oc=5",
       "date": "2026-12-19"
     },
     {
-      "title": "日経商社株トップ10指数ETFが上場 5大商社が構成比9割",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HZ2NWcUl2NzQ5U2JjZmRaSWgwcnVmeS1QZVRobVBvYUhEZFlWUzJWVUtEQmpic2p4MkRHRUthTTdDdWFvejdJVzd3dnhnaWtrQ1plN0ZmUmJjZlY5dXZMLURORWZHS0xiemI3cw?oc=5",
-      "date": "2026-12-18"
+      "title": "原油は０．３２％安＝ＮＹ原油終値",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yYlNhNjdjcUhOWVlfeVB1ZGJPZUR2bjlwdm00ZWVrOTJBbGo3Z1M1ZDVMWU9lNXhVWUFMTDZIcDFNNWoxN1Qtbg?oc=5",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "トランプ氏、米国産原油の中国での精製を提案 中国製油所の遊休能力が米国の需要と結びつく可能性",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8ycGlETzlMQWk0WjE3MnRZWUtiM2tCVERlb29EcGpJdkxjZmNCSDdWcVhsYlBKTHlPdzNQbVZtcnlIVlQ5Q2V0SEFPZ2Y5cVh5aW9ZSVpuR2ZhS0l2aXRnN0ZCZ2hncm9Md3JhUzVMV0k5RjFB?oc=5",
+      "date": "2026-12-19"
     }
   ],
   "建設・資材": [
     {
-      "title": "ゼネコン・不動産 建設費高騰の呪縛",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aaXhSVldlb016akdfd1QyeG9JQXJMcE9OZ292Q2ZCR1Q3WVJSMlk0NEJvY2l2UFhxMkppR3VmbWYxZ1p2d1VBcXR5eGM1N09Oa0tNMl9HaXI?oc=5",
+      "title": "ゼネコン「技術者数」ランキング【日建連加盟128社】半数超の会社で技術者数が減少、スーパーゼネコンで唯一減らしたのは？",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mUDg1SFVCRmF2NTFidFRJa0pnREYzNWphSW9Uem1lWnRMM243WDBXMlRuSmVIcWNISFVlN0pVelhYTHRiT19jMEJQYTA?oc=5",
       "date": "2026-12-18"
     },
     {
@@ -117,12 +100,29 @@
       "date": "2026-12-19"
     },
     {
-      "title": "ゼネコン「技術者数」ランキング【日建連加盟128社】半数超の会社で技術者数が減少、スーパーゼネコンで唯一減らしたのは？",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mUDg1SFVCRmF2NTFidFRJa0pnREYzNWphSW9Uem1lWnRMM243WDBXMlRuSmVIcWNISFVlN0pVelhYTHRiT19jMEJQYTA?oc=5",
+      "title": "鈴与建設(株)の保有銘柄一覧",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FS0VlUkxYajVtVVNiU2l5d2RBY3RzLW5yc0ZpMXVYN2lxOGxUTXRvSzFpSFBrS01ud1FHVUFxVzRBd1Jxa093NTI4OTlVaUNsaU1JR2liRnY0a0tK?oc=5",
       "date": "2026-12-18"
     }
   ],
   "運輸・物流": [],
+  "不動産": [
+    {
+      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "【戦略】第一ライフ系の私募REITが合併、資産規模3000億円に",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rYUxxaDFhZlcxMVkwdl9RWnlKN28xb29GdVRPSUVTd0tfT2thS3Q1VlhKSmI1RUpWYlh5MGgzaTJWOGpUZ1ZTbkxKRWMzeE1RVl8xVW1WSDNZdGF3eGNaZVdB?oc=5",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "日銀が1.5％に利上げ。金利上昇でもJ-REITに投資妙味はあるのか？",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVRqWHpFMWtYRWZrN1JXQ0o4dWxhYlg0WldzbVdhZHJjZnRQdXJEdi1DZGJ4WFQ2TTlSSUFvZUY0T3lJck1ZcTRBb0l1WjRLMk14b0ZIYWFmc3ZFdEc5LUhwdnhjZWxaRTctRGlwTWNrVHZySzE3QnpBLUhkbG9BdGhn?oc=5",
+      "date": "2026-12-18"
+    }
+  ],
   "素材・化学": [
     {
       "title": "ゴールドマン・サックスが注目する2027年の米化学株トップ銘柄 - Investing.com",
@@ -135,41 +135,12 @@
       "date": "2026-12-18"
     }
   ],
-  "不動産": [
-    {
-      "title": "日銀が1.5％に利上げ。金利上昇でもJ-REITに投資妙味はあるのか？",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVRqWHpFMWtYRWZrN1JXQ0o4dWxhYlg0WldzbVdhZHJjZnRQdXJEdi1DZGJ4WFQ2TTlSSUFvZUY0T3lJck1ZcTRBb0l1WjRLMk14b0ZIYWFmc3ZFdEc5LUhwdnhjZWxaRTctRGlwTWNrVHZySzE3QnpBLUhkbG9BdGhn?oc=5",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "星野リゾート・リート投資法人が第27期決算を発表、1口当たり実績分配金（利益超過分配金含む）は7,225円",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnd3LU5iakJQRmQtemxDaVJCaEZWRjl0Y2xMRFpseFd1bVN5WXJGREswX0tCNzhNdzdLRmxKU3FNZFRPVlBZRmlMc1ZoTzdMVGIxU1MtYkVSYmRRWXBRZkRQT01ZS0xtenRnS2oyZWdiSGNlRE84VHV4WE9YcDFlYTYwSFJMUWc?oc=5",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "ホテル売上ランキング 日本｜REIT開示の施設別売上高30施設、宿泊業全体は2026年9月6,401億円",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNazBnS3FJVzhCQm5jX0JLR01taGNNX1RqUUJ1b0xBbGRFOHBzVTV3VVExTzhpeDVXSll1SnJsd0hJNDF3MXpXc05melZTT1VMLVkzQXpZQ0NtdUpjSzM0OVJISDZSOW11WFhDUzA4dk9xSjdmd1Q2WklTTHZITUZKUl9KbHdiMmlqZXdPSURuaDZhcFBYTVkwTTVuSmRKeXc?oc=5",
-      "date": "2026-12-18"
-    }
-  ],
-  "小売": [
-    {
-      "title": "百貨店去った商店街に新規50店 岐阜・柳ケ瀬で何が起きているのか [岐阜県]",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSGFsY2toT21zR052aHRCdXd2VmhZNmZsdV9rM0RYMHRidHdoc0JJb1VBXzNVblEtdDBuLWEyeHpsclRVNHlWRlNpTzZ1Mi0tUG1OM1R2dHREejcwMjVvTzlZVXB6T28?oc=5",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "BHV：存続可能な買い手不在で、パリの百貨店が清算へ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11emdkR1c2SVhucVFfc0o2T05LSlFua1hDNkhNNGRrQ1J3ZjNYcjBFNW43eUdxRHdTVHZTb1VLVW41X2R3c1lvV3lKaTdiT1JfVnVMRkx2d2RtTzJtb1FPeks5Mm0wbHJwQW5mazFFSFpzcTBn?oc=5",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "総額50億円!鶴屋百貨店で｢黄金展｣始まる 熊本地震からの復興を支援できる商品も（ＫＫＴ熊本県民テレビ）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lN2R4TEphNFZUVHh4d0FvcWxDVVV1MEl2NzZFYmZ0T2g2NGFaWnlzSUlyM28yLTZydGFaXzRmckV4ZHlqN3BxZkY2MndjaWRROVBySjk0YVhLM0NuQ2ZqZmI2S01MeDZOTmpVRVhJbk1ySFFFdVJieHdmal9uLUE?oc=5",
-      "date": "2026-12-18"
-    }
-  ],
   "電気・ガス": [
+    {
+      "title": "関西電力(株)【KAEPY】：株価・株式情報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54bGVvOG1fOG5leWJWM3N4Tkd4MTZScHlsa0VYRzRpVUhZQ0lHOGNtUVFaU1g1XzBxT1RhR0c4TVlKY1VJTGc5R0pXSzJVRE5r?oc=5",
+      "date": "2026-12-19"
+    },
     {
       "title": "東北電力(株)【TEPCY】：株価・株式情報",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VczdrYjBCUUZ0ZE8wUDZkNmRreUg2OHF2czg1QzlQd1hvMUVobjlDVzB5Q2VuenFUVHVTWTNNQ2Jqc3JOcjJHb1VIa3FqVEtY?oc=5",
@@ -183,11 +154,6 @@
   ],
   "銀行": [
     {
-      "title": "メガバンク 普通預金0.60％に引き上げ 1992年以来の水準",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQlFUQk13eTBhbzRtVXphME1UVUNQZk8xZnRndXdsZ2VCVkxHRTBVRjVrUTkxNkp2bC1rWm9ubVVMUmVGV2t3aTBHalFPQnNrc1RIQk8zOA?oc=5",
-      "date": "2026-12-18"
-    },
-    {
       "title": "なぜ日米の銀行株は下落している？「悪い金利上昇」への転換と今後の注目点（土信田雅之）",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZeHQwLVYxY1RmX04zZ3gyOEoyekdKckRPVjQ3ODU1a25tbHNyUEM2MFpYUWxBSWp4MVFaemFfWlBpc0J1ZE5xNkVkakxFVTRybzNvZkYwNXVSZw?oc=5",
       "date": "2026-12-18"
@@ -196,8 +162,30 @@
       "title": "日銀の利上げうけ メガバンクが普通預金の金利を引き上げ 三菱UFJとみずほは短期プライムレートも引き上げ 住宅ローンに影響の可能性（テレビ朝日系（ANN））",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GLTdNNEF0VHN6TnVNR3lOT2h6RllHU0w3bnVhNWtCWkprOEFUVFVHZkFrd3Zsbjh0UlJNTm14T0N3SVlhZnJIQnVQVmRPMEVqWDFoeWFRendBczB5RWNzek9jQzlaQUFHWncyeXRqcmhFejE3a0hVRXhfaVF4MHc?oc=5",
       "date": "2026-12-18"
+    },
+    {
+      "title": "日銀利上げ受け メガバンク3行が普通預金金利を引き上げ うち2行は短プラも引き上げ",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uNmlPb0tqekZBSDFBMzVjbVhqUm1oZWxZOWhXZ2p1a0Q4X3BZdkV0eE5td3ZtTGFYMU1PTnVaNVFWMkRtSGI5SDNJTG1OamJKS2FPZVFTY0tZWWowcndvWDFyNlN5cVM5eVBPb25DSWl3UQ?oc=5",
+      "date": "2026-12-18"
     }
   ],
   "鉄鋼・非鉄": [],
+  "小売": [
+    {
+      "title": "百貨店去った商店街に新規50店 岐阜・柳ケ瀬で何が起きているのか [岐阜県]",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSGFsY2toT21zR052aHRCdXd2VmhZNmZsdV9rM0RYMHRidHdoc0JJb1VBXzNVblEtdDBuLWEyeHpsclRVNHlWRlNpTzZ1Mi0tUG1OM1R2dHREejcwMjVvTzlZVXB6T28?oc=5",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "鶴屋百貨店3連敗 社会人バスケットボール女子のSB1リーグ",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oVVdwRU9YZDZvcGVhdXhvWXBMV2x2RmJNbkx5WFRQMm5xR2JLNlJwMUQ5Zl9xRDA3Zk04VFlvd2hwTWVMdGJqa2hfLUFvdnM?oc=5",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "硤合憲三さん、りくりゅう…変わり羽子板 うすい百貨店で19日まで展示 福島・郡山（福島民友新聞）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4b2hFMkFJVDhLanFXN3NRenRlcWF0Ml9JdWVUVmNIVm1VWTdhMjkzNEJscXlFNXM3RDU0NjRDQXE4cVRvb1BqYVVBeXJ3TTFkSEtiUXdXTEZfcU15RDNENmdsbW9GM19nQWZ5dFc1ZU42QVpQbkxiSFM1bzVrVjA?oc=5",
+      "date": "2026-12-19"
+    }
+  ],
   "食品": []
 }
