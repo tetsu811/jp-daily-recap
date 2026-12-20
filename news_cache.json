@@ -1,22 +1,10 @@
 {
-  "金融(除く銀行)": [
-    {
-      "title": "証券株の配当利回り8%時代…過去最高水準の業績で「祝宴」を予告",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OS3hfTkVybENkQmphaWFDdWZsU3BCZkFBelREWENBZzhQdGpIdllYOVJkMFh5M3M5QmN0N29FVDNXbndRRVVncXJTZDluc00?oc=5",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "主要証券株の配当利回りが約8％に…好調な業績で期待高まる",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UOHBTSHprRWdBR3I5eGV4UnNRdTRtUWE4TWQtQ1JmUEF4cGV2TXkwZEkzUDFtcldSYV9VSXVUUnMzVmdhaVJrb1FDVklNQk9ZTGpmdmEtUmt1OF9uYkY5LS1GZw?oc=5",
-      "date": "2026-12-20"
-    }
-  ],
   "情報通信・サービスその他": [],
   "電機・精密": [
     {
       "title": "野村 世界業種別投資シリーズ(世界半導体株投資)【01313098】：基準価格・投資信託情報",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13U2tSeDgwM2x6NWhvM3FQd3VfcU94dTd0MFRoUFVUZVZGOGNpWDdXQ1FoQk5kSmkxWHpxNkZyWDJoWjVrcVNZNWh4WWlVMUkxMDZHRA?oc=5",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
       "title": "半導体株の見通し：2026年12月20日～2027年1月第1週",
@@ -24,9 +12,41 @@
       "date": "2026-12-20"
     },
     {
-      "title": "バークシャーの3,040億ドルポートフォリオに半導体株ゼロ グレッグ・アベル氏のAI発言が理由を説明",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xek9UVzZpMTVtZTZxVzhKNS1jYWowVmc5dmxVN2dsdTY5TXp6a3FPRUJSVFZqMmtpdF9tVHlwWTZWZWwxWElKTjZEZk5udFFEYUI0TG1QOU5EZ3pUdkdwS0pkZ0hxU3Y5OHo2a0xjMk9SMkEt?oc=5",
+      "title": "東証反発、終値は５万９８１４円 米半導体株高でＡＩ関連に買い",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0TXNPMkpoTjNzYlJkODI1dWkwaFc0M293LWxxRkxvYWVXak9WVE05eTdPeGFRdGxKdFhxM2wxTVpnXzBiTmRYX0pwS1V5NWdqVXlDYzhoS3FmYnpKUm5Nb2ZFVjlBS3IzaGR5YnpBSVVpeUk?oc=5",
       "date": "2026-12-20"
+    }
+  ],
+  "金融(除く銀行)": [
+    {
+      "title": "証券株の配当利回り8%時代…過去最高水準の業績で「祝宴」を予告",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OS3hfTkVybENkQmphaWFDdWZsU3BCZkFBelREWENBZzhQdGpIdllYOVJkMFh5M3M5QmN0N29FVDNXbndRRVVncXJTZDluc00?oc=5",
+      "date": "2026-12-20"
+    }
+  ],
+  "医薬品": [
+    {
+      "title": "中外製薬(株)【CHGCY】：株価・株式情報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCVnA4UjRCanhXVlZnUHJHU3c5ekpPdGpZTjd5QmYtdnQyd2Y1NzNJX1FpVjZFZ09zYjRTSzlzSlU2a0lNdksySUxhaU9WMFp0?oc=5",
+      "date": "2026-12-21"
+    }
+  ],
+  "機械": [],
+  "エネルギー資源": [
+    {
+      "title": "ゴールドマン・サックス：原油価格のプライシングロジックが転換、ブレントは2027年末に70ドル台後半へ",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nQnNLeTdNMWRRXy1sM1IwRE9sVVJ4VDB0bk9mNURmeTlaYUxncldzbGFnYkNDbG10c194Mml2SUMzaHFpRkFSbmpSMWpHa25GY0hiYUtZSjNKaERHUzRJMkZmVG5VYWZObW14Wmc0RTQyaFBh?oc=5",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "イラク、米石油大手に好条件提示－原油生産の倍増へ投資呼び込む",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYRkthYVBDN2t5SERrYTczTkpDVGF5VjBWRDFiaXYxd1RyY04wSHlueW5oZGk1ZG9CVmVINGM2UWplOElwRHRYZFFZcnZhMWk5RU50X1AxZFlqR2NQekpuTjcwU2FsYXdpZDYtdkVLMkhNc243?oc=5",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "ベトナムで２兆ウォン稼いだ韓国石油公社、また原油発見…生産量算出試験も成功 : 経済",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUTlZZmZldlN6WFFNeU5aZHZ1dlZobUpoam5tZVFsZmUwcXdmVjQ0eHJST0MxQmtzSTFoTS1sR0ZBZ0prYmNKRnNzeUZqV3M3N0h6V1M4b0ZlTmZE?oc=5",
+      "date": "2026-12-21"
     }
   ],
   "商社・卸売": [
@@ -34,53 +54,27 @@
       "title": "バフェット氏死去、日本の投資家が追悼－商社株投資の功績は今後も フォトギャラリー | TBS CROSS DIG with Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qZE4wMUgtaGJ0eVF2MUh0MTR3cmJjTmJOY0pfTHRLRW5iNDJCMktZYWU0cUJsM0hQakpLczRzZEVEZnIybUNxYzBkaTlndTNDSkxrcW43WEtQOVFLT2M0ZEtORVJjU1lpQTdmTDk1VXN4YTJfckxqQ2VPYjQ?oc=5",
       "date": "2026-12-20"
-    },
-    {
-      "title": "「商社株指数」連動も…ETFの新規上場が過去最多",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TN1hmZWR4ZnBCSXJmLWlZYzV1NV9hNjhvUzQ4V3pEYXg1M0Rsem0ydjVmeVlzbzFFVkRpVFdtbjhUZFNsRFc0dnFkb0xsOG52alJjZTBldC1xTnZRTnZFTHh3?oc=5",
-      "date": "2026-12-19"
     }
   ],
-  "医薬品": [],
-  "自動車・輸送機": [
+  "自動車・輸送機": [],
+  "素材・化学": [],
+  "銀行": [
     {
-      "title": "三菱自動車(株)【MMTOY】：株価・株式情報",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1USTFpam5sNXg5WEpiaEVJZVhYbEdELTFaa1p5cWpTUkxZV3A0WnZNb3FNZFdrY0tNYUlXOVcxazhreE85RzBLZmdUcTByaVNu?oc=5",
-      "date": "2026-12-19"
-    }
-  ],
-  "機械": [],
-  "エネルギー資源": [
-    {
-      "title": "イラク、米石油大手に好条件提示－原油生産の倍増へ投資呼び込む",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYRkthYVBDN2t5SERrYTczTkpDVGF5VjBWRDFiaXYxd1RyY04wSHlueW5oZGk1ZG9CVmVINGM2UWplOElwRHRYZFFZcnZhMWk5RU50X1AxZFlqR2NQekpuTjcwU2FsYXdpZDYtdkVLMkhNc243?oc=5",
+      "title": "３メガバンク、ＡＴＭ共用化頓挫 みずほ合流見送り、流通系と連携",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41NzByZXg5c0hfUXFVVGJhZzJ4WmFCT0c5dVRtbkxzaldUcmVQQThIaTNYZ09YOGktV3ZtaGJhVjQzcHY3ZHBrLXdackVYQ1gyQlZSbnZKdV94YjZEdFZLelI3OA?oc=5",
       "date": "2026-12-20"
-    },
-    {
-      "title": "【原油ウォッチ】タンカー炎上、サウジの石油施設に相次ぐ攻撃…それでも原油価格が4カ月ぶり安値をつけた理由(1/3)",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qUjBKdEdKNlp5dVBDMEpwZnhka1lqOGdnZ3BHTDNXZTQzcFBxdTQ2TWdZOTZ3SE1Xc253NWMwNWRMeXZKNnpCdEJGRUlmODZqLW1sMXVR?oc=5",
-      "date": "2026-12-19"
     }
   ],
-  "建設・資材": [
+  "建設・資材": [],
+  "不動産": [
     {
-      "title": "矢作建設5年債：東海地方のゼネコン、コベナンツ付きでデビュー",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SWXBFMEdwczY5MWhqQnV5Q3p2UnhNMUdEN0NRbHRNLVdNQ2xqTXZsaHV3SlAyVGZFZFVJN2NSTWZmbjE5aUN4X3J2REg?oc=5",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "ゼネコン・不動産 建設費高騰の呪縛",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aaXhSVldlb016akdfd1QyeG9JQXJMcE9OZ292Q2ZCR1Q3WVJSMlk0NEJvY2l2UFhxMkppR3VmbWYxZ1p2d1VBcXR5eGM1N09Oa0tNMl9HaXI?oc=5",
-      "date": "2026-12-19"
+      "title": "【ＲＥＩＴ高配当利回り】ランキング (12月18日現在)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YYUNsakMyRkY3aFVKTU50RG0za0M4SUVWenk0S04xOGhyc1lkdVJPZGVBTTBWVnF5ZjdzWkRXdEtkZEY5SVhBNDJyZkY2N3pyX1Z4RE9VVHBncVhVeDd4dA?oc=5",
+      "date": "2026-12-20"
     }
   ],
-  "素材・化学": [
-    {
-      "title": "ゴールドマン・サックスが注目する2027年の米化学株トップ銘柄 - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtVHR4c0Z2OVd1Q3NTYXduMGN5N1o4TXB4YV82b3ZkM1NjNC1ENGt3TkVXMzBqd2pmOU50LXZCN1Fpc3FudXRfNENrUWh2RUxFdlY5MFdNdzQ4Wk5tVy1fb2hRbmpHcFUzU3VoRzhwNTI?oc=5",
-      "date": "2026-12-19"
-    }
-  ],
+  "運輸・物流": [],
+  "電気・ガス": [],
   "小売": [
     {
       "title": "「しろたん×山口井筒屋」が異例のヒット 地方百貨店の「集客は難しい」に一石",
@@ -93,31 +87,11 @@
       "date": "2026-12-20"
     },
     {
-      "title": "百貨店去った商店街に新規50店 岐阜・柳ケ瀬で何が起きているのか [岐阜県]",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSGFsY2toT21zR052aHRCdXd2VmhZNmZsdV9rM0RYMHRidHdoc0JJb1VBXzNVblEtdDBuLWEyeHpsclRVNHlWRlNpTzZ1Mi0tUG1OM1R2dHREejcwMjVvTzlZVXB6T28?oc=5",
-      "date": "2026-12-19"
-    }
-  ],
-  "不動産": [
-    {
-      "title": "【ＲＥＩＴ高配当利回り】ランキング (12月18日現在)",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YYUNsakMyRkY3aFVKTU50RG0za0M4SUVWenk0S04xOGhyc1lkdVJPZGVBTTBWVnF5ZjdzWkRXdEtkZEY5SVhBNDJyZkY2N3pyX1Z4RE9VVHBncVhVeDd4dA?oc=5",
+      "title": "$エヌビディア (NVDA.US)$ スマートマネーは小売株の掃討に動いた。重要なのは「いつ」ではなく「どこ」かだ。",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEMzNlc2UE1fMkRBLXZOVXZTMHlBZUlqdWRHS0VodGxWRm90MDM1Ry0tRjdxWDhkUjZBbExqeUJ3NTNmUFAwc1IwQWc3SmhyTTEyVTZJVEJtVnpyOGhfbWlXWVBzWWlrckdFcW1LU0QzT1hNWXRSdTJvRVpGN0JaVGJ5TXFsRTEyUGMtdS1uZ2pSd2IteE5IcVNMeEhlOTNqZEhmN21Fd2NjZTg?oc=5",
       "date": "2026-12-20"
     }
   ],
-  "銀行": [
-    {
-      "title": "金利引き上げ、家計へのプラス効果は「６０代以上」で大きく…３メガバンクの普通預金は年０・６％に",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xcEVRUE5IYWdsc2JUcVh6ZjFQc1FUbHd5RmVuTUVHWUtGUjZwaFBzaU1ZUldCQWxQY0lpWGg4LU0wX0NwOHZZRHl3UjctZWRXdlVFLVEydUU2UElIQWxJV0Z4VEw?oc=5",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "インド準備銀行、コタック・マヒンドラ銀行によるインダスインド銀行株最大9.99%取得を承認",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RcVJfSHY4VlFsM3dKQ0duR21EbVIwd3NiRHd2NjdUYllfUXBTRGF6a3R0NU5aQTVDMjRNSnRVLWdvSExEX2FMZXQ1clc0YmUwNl92aWFIeV9EeUR2dGlnaXQzbldxUEpuM1FLQlRSTnQ2Vk9S?oc=5",
-      "date": "2026-12-20"
-    }
-  ],
-  "運輸・物流": [],
   "鉄鋼・非鉄": [
     {
       "title": "非鉄金属溶解・保持炉の世界市場（2026年～2032年）、市場規模（るつぼ炉、誘導炉、抵抗炉、その他）・分析レポートを発表",
@@ -125,6 +99,5 @@
       "date": "2026-12-20"
     }
   ],
-  "電気・ガス": [],
   "食品": []
 }
