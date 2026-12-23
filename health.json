@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T00:00:25.952197+09:00",
+  "checked_at": "2026-12-24T05:48:14.754473+09:00",
   "expected_session": "2026-12-23",
   "status": "error",
   "expected": 458,
@@ -2833,7 +2833,7 @@
       "status": "unavailable",
       "bars": 160,
       "errors": [
-        "Kabutan: ValueError: Expected closing session is absent",
+        "Kabutan: HTTPError: 405 Client Error: Not Allowed for url: https://kabutan.jp/stock/kabuka?code=9362",
         "Yahoo Japan: ValueError: Expected closing session is absent"
       ]
     },
