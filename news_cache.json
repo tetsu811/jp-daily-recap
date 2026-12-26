@@ -1,35 +1,7 @@
 {
-  "情報通信・サービスその他": [
-    {
-      "title": "ドリムアーツについて、光通信(株)は保有割合が5％を超えたと報告 [大量保有報告書]",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UX1ZfM25ud1hVTkUzQWZmWTRTS09YTk5kM0pTQWw1Yk1MM0JkZkp3NUhCX3NMQlV4eXIwODZaT1BrOXVQcG1faGIzSkJ3cV8xaTRnb3QyS2l1TWQtcmU5dQ?oc=5",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "米国株、主要3指数がそろって上昇スタート メモリー・光通信株は逆行安",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nQ3lBcEtnNzdTN25zN0w1cnNTZWhVc1NUQ25rQUl2dXo3QTRKLUNHQ0x6aWFxUlIxdzJ6NExHMjUwZFdRRWxGRkkzY0JSekl5aldFaklEazZTUEdOQ3lvS0NJUFFrQUhHR3FDb0tjb1FoQkF2?oc=5",
-      "date": "2026-12-25"
-    }
-  ],
-  "小売": [
-    {
-      "title": "「ぴよりん」が東京におでかけ！京王百貨店新宿店にて『ぴよりんおでかけセット』を3日間限定で販売！",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDaUVUT1g3cUxOaHZmaV9IMXBzWVpwSE5rWHhPZUhlbktRTWQ4b2FpaHJlNzFkOXVBSzl5RjdBU3FMX1pVNFNvdmJwRmhXdGhWRVU4MTR4ZWVHR3BicVFja3dGU2VfS0w1YlZV?oc=5",
-      "date": "2026-12-26"
-    },
-    {
-      "title": "【京王百貨店】モナキ×京王百貨店1stアニバーサリー始動！第1弾は「タイアップ福袋」の販売",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1aUngxa0ZnSEpNUDZzVENMWDlvMzVVODA1MXM0eUs4OTg4OGxKbW9rZ2VZbTVfVEhhQXphZDhrLVlLYmM?oc=5",
-      "date": "2026-12-26"
-    },
-    {
-      "title": "「珍動物ワンダーランド」始まる、びっくり・なるほど24種、近鉄百貨店四日市店",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CQ0pzcXFPNU1WaHo2RWdyOWpvaEpWcE9UWlFiYXRJNlpuQXUtdDJoczd1RHhlUl9SQl9wRm1BdEtPc1E5N2dpMmVUQUxlc2FwWmhrZFZ2MjljNmc?oc=5",
-      "date": "2026-12-26"
-    }
-  ],
-  "食品": [],
   "金融(除く銀行)": [],
+  "食品": [],
+  "情報通信・サービスその他": [],
   "電気・ガス": [
     {
       "title": "関西電力(株)【KAEPY】：株価・株式情報",
@@ -37,21 +9,14 @@
       "date": "2026-12-26"
     },
     {
-      "title": "東北電力(株)【TEPCY】：株価・株式情報",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VczdrYjBCUUZ0ZE8wUDZkNmRreUg2OHF2czg1QzlQd1hvMUVobjlDVzB5Q2VuenFUVHVTWTNNQ2Jqc3JOcjJHb1VIa3FqVEtY?oc=5",
-      "date": "2026-12-26"
-    },
-    {
       "title": "中国電力(株)【CGKEY】：株価・株式情報",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzUWI1Ymc3dzZBTE12Y0VoQXRCUkJVZWw1TnkwRWdiRlRVb1FNWjltR1lmMHhuZURBZTh3ZExfYTRwVEd5VUtrTmt6ZVBMd0Rx?oc=5",
       "date": "2026-12-26"
-    }
-  ],
-  "運輸・物流": [
+    },
     {
-      "title": "東日本旅客鉄道(株)【EJPRY】：株価・株式情報",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oN3Z2OGJ5ODZuQ3piZlB0bUh3YW5YUm95NXE0WDZ1a2t4M2xqTFo4czVQSjZXanBteGxzbkY2bnk4cGtXY0JqRlFmNmNLN3pf?oc=5",
-      "date": "2026-12-25"
+      "title": "東北電力(株)【TEPCY】：株価・株式情報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VczdrYjBCUUZ0ZE8wUDZkNmRreUg2OHF2czg1QzlQd1hvMUVobjlDVzB5Q2VuenFUVHVTWTNNQ2Jqc3JOcjJHb1VIa3FqVEtY?oc=5",
+      "date": "2026-12-26"
     }
   ],
   "不動産": [
@@ -59,11 +24,6 @@
       "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
       "date": "2026-12-26"
-    },
-    {
-      "title": "今こそ現物より「J-REIT」がアツい…ほぼ全銘柄を持つ投資家が見る「4つの指標」",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aNkNvakx4WUtRT3hVdHZYa1BDNFZhY0FmeW1PcFFpb0tvQ2ZxclpBeEZfVUVPa3MzTDVadWlvbmFjY2ZYeHJVOG84OWhnSlVBay0xekp3?oc=5",
-      "date": "2026-12-25"
     }
   ],
   "エネルギー資源": [
@@ -73,17 +33,34 @@
       "date": "2026-12-26"
     },
     {
+      "title": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QcFJneXBURV9IVE95NkR1TkprSDhSYTJpMllvZ2t3cWZwM3loeFcyY0FKUlJ2YWlwbWx3azNubDVnbS1ITHU2TXlEMVJ0TERJdkZfMi00c2VpaThRZVpFdi1nRDFLTEJwbkN5QQ?oc=5",
+      "date": "2026-12-27"
+    },
+    {
       "title": "中東情勢の緊迫化で原油高も、台湾中油は据え置き 来週のガソリン・軽油価格は変わらず、累計吸収額は約1,900億円",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3aHVibDlZU0NYRHRGQmFOYmtOeFpNd3ZiZ1NyRlhFYVNFc3NNSDNtc1Z5RTNyeTdkYlZ4blptc09xQnkyYVM3bjIyRnViM19BRER2MGpPQlZma3dHNTR2amhPdm55NWhVQW8tLXBDempCSmsx?oc=5",
       "date": "2026-12-26"
-    },
-    {
-      "title": "原油100ドル超も 2027年ホルムズ危機「三つのシナリオ」",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBseHNaeE85eFdDYWFIQk0ySUY2a2tjQjNVc1N1Q3VLblBVMjhYX0JISjNMc1Vxa2dud0laZUUtOWVHalY0a0Y5bUdRUGwyZU9MRmVyX0lFXzlxcXdhNS1TQVhkRmUtaUhldkFKNXBQQlFDRlhuNmNkVldQendXWGM?oc=5",
-      "date": "2026-12-25"
     }
   ],
-  "素材・化学": [],
+  "運輸・物流": [],
+  "小売": [
+    {
+      "title": "【京王百貨店】モナキ×京王百貨店1stアニバーサリー始動！第1弾は「タイアップ福袋」の販売",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1aUngxa0ZnSEpNUDZzVENMWDlvMzVVODA1MXM0eUs4OTg4OGxKbW9rZ2VZbTVfVEhhQXphZDhrLVlLYmM?oc=5",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "「珍動物ワンダーランド」始まる、びっくり・なるほど24種、近鉄百貨店四日市店",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CQ0pzcXFPNU1WaHo2RWdyOWpvaEpWcE9UWlFiYXRJNlpuQXUtdDJoczd1RHhlUl9SQl9wRm1BdEtPc1E5N2dpMmVUQUxlc2FwWmhrZFZ2MjljNmc?oc=5",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "【大丸心斎橋店】301年目の幕開けを祝う、2027年の迎春装飾！画家・佐伯和良の「未」アートと「アマリリス」が館内を彩る",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EeEVRRE0wUklPbFRVUkQ0V2NuTG12ZjJrbEtBTVNUQlFOOWR0c1Y5cmV4bmNXMnVzRUt2NUZHd0JUNkpZMm1scTMyeE1ic2hLeUNXODBQdlRLNTdneVpBc2xfSG5DSDJ2NlBz?oc=5",
+      "date": "2026-12-26"
+    }
+  ],
   "建設・資材": [
     {
       "title": "大手・準大手ゼネコン14社、平均年収1000万円を超えたのは何社？1位は鹿島建設の約1245万円、大林組・大成建設が続く",
@@ -91,70 +68,26 @@
       "date": "2026-12-26"
     },
     {
-      "title": "清水は過去最高益、鹿島・大成・大林も利益予想を上方修正…ゼネコン4社の業績が上振れたのはなぜ？",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySVlFdXFkZm5FdllXSGhNRTl2YVNxaElSdm9JcjNwQVVhVGYzN3BDTnhhd1hDZk1EUFVPdngzTDgtX0J4MEt3cHM5bzc?oc=5",
+      "title": "ゼネコンの平均年収ランキング2026｜鹿島建設が約1245万円で首位、大林組・大成建設・清水建設など14社比較",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZdEEzRUNTS2t2QmNPb09BUnZ6N3hhWkxYOUE3WkM2TmtXWHlqd01LZDl0OUlhX0pLTERCWlpEOXFWbkIxSmxxTGJYWmE?oc=5",
       "date": "2026-12-26"
     },
     {
-      "title": "【27年のゼネコン業界】選別受注が進む一方、再開発停滞リスクくすぶる…建築費高騰でデベロッパーの開発意欲に陰り",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsaHJNMWEwOERMVEtnMzRycjlFZ3c0d1pMSDd2bE1vSjA1VlNhRi1lSWNrS01SNC1jNjBLVXZ0dmMxeExPUG1kOTJqdWo?oc=5",
-      "date": "2026-12-25"
+      "title": "清水は過去最高益、鹿島・大成・大林も利益予想を上方修正…ゼネコン4社の業績が上振れたのはなぜ？",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySVlFdXFkZm5FdllXSGhNRTl2YVNxaElSdm9JcjNwQVVhVGYzN3BDTnhhd1hDZk1EUFVPdngzTDgtX0J4MEt3cHM5bzc?oc=5",
+      "date": "2026-12-26"
     }
   ],
-  "医薬品": [
-    {
-      "title": "小林製薬株がストップ高気配 買収提案のNSSKが株式11.8%取得",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JenJlM0lyd2FSTnp0Z3lHcGo4TEd4OTUyVjBzaWlqQ3dTSjZFTl9FYVNPVmlwYXI5Zm9XMEVacGlaVFlTa1F0YkpIQVZNSXg1WXE1VEpxLWlmOS1mVm5wVFl2OGRBYThZTHI0aQ?oc=5",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "加速する製薬ファブレス化、成長戦略「創薬・先端医療」で国策投資が進む医薬品株",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjQ2tpS0hLTG9UMVl0ZkhVMVl3R1RRSjVxQTE2cExUaGxMbFJZdmZFQ3Z3a3ZRdUxBeVdyLWloVUR5cV9lNzNnM0xHTVB3X0R5d0dMeU5hUWZIZw?oc=5",
-      "date": "2026-12-25"
-    }
-  ],
-  "鉄鋼・非鉄": [
-    {
-      "title": "東証業種別ランキング：非鉄金属が下落率トップ",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vOXB3WVpTSVBhQmNiQk1CRG5xbXJlNk9qWGpfbGdxczZVUHh2bk1UNHFYaWxsVU96ZlJaTVpaVmQxaFlYbzJPUkp1RVVKZDEyMmRKeWJQX1Q1YmR5cXRGbjJB?oc=5",
-      "date": "2026-12-25"
-    }
-  ],
-  "自動車・輸送機": [
-    {
-      "title": "日産が2社に出資を要請 トヨタは「検討せず」、ホンダは再協議へ",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50WUNnQVdnSmktM1h0Vmt0NGhWX185R0pLelVtOXRxdV9hbFd0cmF2VFdZU2xxT0JBQjJkSXZ1Z2NmNkZZNmlINVdJdG15OWJpRGJpa3BqalJfbDA4MTRRMG1ubW5fOEQtYnRsNw?oc=5",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "日産自動車株が一進一退 「トヨタとホンダに出資要請」報道で様子見",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qZUdsbm9vUGk1dmFaeExaNFpmWWJKMmRFcVpZaXM1NENoSlVMbVBucHp2MmdUbmRuNFNHc1EtcHJFS0VLdG53bnQwdDhIQ1c3MF92YVp2M0g4SkxtUFFPQlVFQmpNc3hObm9uZw?oc=5",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "トヨタ・日産提携交渉に部品共通化 中国猛攻で日本車「競争より協調」の難路",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBubkxKM1I3akJuUTlidlNkemRrNjJYd1hSUDJtNl9hTWRHOEpTSk5WQ2xNUXhyR2JjbGs0cFlqZndYdnk1aHJWLW9rY3dxU3JrcFVnaEVqamY5U3RHOHc3NldhNVZFeGc?oc=5",
-      "date": "2026-12-25"
-    }
-  ],
+  "医薬品": [],
+  "商社・卸売": [],
   "電機・精密": [
     {
-      "title": "日経平均は反落、半導体株安い 商い閑散で方向感出ず | ロイター",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzVPSnVRYmg1MDNGS1lPeG9OXzZWMGVtcDhScVNLMGNWeHJ4S2ppX1FCQm14ZmNaVVhnbDA1Z0ZXVDZvdnVBcDlRd2J0VGdIQ01nUzV5SW1FZ0dEMmpyY2w3SVc2bVMzcDdCQUprcXZ3VHRUWXlsSW9YZDd2R0FxOEg5Z05jQQ?oc=5",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "前場に注目すべき3つのポイント～半導体株の底堅さを見極めながらの相場展開に～",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tcWxDQlVqU01kLUhfU3Bwd1VVTWZQQVdGX2tqWWt0TnR2cG91WElKUXVCbXVQLS14aUlZWUcwNTZGcXBlb1lOMnpUNU5PaUhmZ2VEeXFtNVk5bG9RbmNkSQ?oc=5",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "半導体株の底堅さを見極めながらの相場展開に／オープニングコメント(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdGdETk4wYUtTNXFXVlZnb2VrQm5GQk1BQXlRbV9vY1NPQmlXd25Ja1FTYTlSOWgzZGtwYWpYMkZJb05YaDV4R2ROU1pjWWRkQllTU1NLUUMySVBKN0Z2RU01ZFpMX3hQZGplaDlabERINXdHTFpVS29jUEtidXVwUXVVNnF0R3c?oc=5",
-      "date": "2026-12-25"
+      "title": "2銘柄の半導体株が2027年のS&P500利益成長のほぼ半分をけん引へ",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53TVR4ZUlEa2E5b19HcXRncUlRMGdQenRaNS1jSllXVnkzU0ZGZzhHclJzZjVkQ3YwZzhfem5MWnhqcTJmMDBGMXlqWE9YZWJMekF1SGFnQksxLV9neWxTZUI5NWRZOTMtRDk3SXFpemI5b1Zl?oc=5",
+      "date": "2026-12-27"
     }
   ],
-  "商社・卸売": [],
+  "素材・化学": [],
   "銀行": [
     {
       "title": "メガバンクの平均年収、前の期からの伸びが最も大きいのはどこ？1位は三井住友銀行の約934万円、3行を有価証券報告書で比較（LIMO）",
@@ -162,8 +95,8 @@
       "date": "2026-12-26"
     },
     {
-      "title": "３メガバンク、ＡＴＭ共用化頓挫 みずほ合流見送り、流通系と連携",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jb1RuTzl4ckVkMWRJQlpSdXNrb3VfQ1U1Zklac0JaTzZJRGljTEtLY0tub3FwdFNQdS02LUFIM1g2eG84M1pKb0VUdnI4NnN6R1M1YTduVFozR3Y3eVZRandFYUhjd285NWYza3AtZw?oc=5",
+      "title": "３メガバンク、ＡＴＭ共用化頓挫 みずほ合流見送 り 、流通系と連携",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EdFAzUVBEN29TZ3ZTVDZQOWhRVF9oRG5wdmtPd21OY2dRMmd3b2x6b3Z3cHZLUy1RNUJxZEFsd0RfWm5vcXhzR3NWYXJMUjI5T1hEZWVQeEs1OEdzeGNQcVVmYw?oc=5",
       "date": "2026-12-26"
     },
     {
@@ -172,16 +105,13 @@
       "date": "2026-12-26"
     }
   ],
-  "機械": [
+  "鉄鋼・非鉄": [],
+  "自動車・輸送機": [
     {
-      "title": "テスラ、独当局がEMAG工作機械資産の買収を承認 ヒト型ロボット量産体制の構築へ前進",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcmgwcXJVQjZpdGF4UWRQd2pub0lsQmFGTW1GSHg4T0pTZHV2cVpqZmNRclBseHJXUlRHY2dZX3FKdEt5d014V3R6VkQ3aWhRelNua1lfcWhvVU91dUtDQUh3M0tDaDB3RHR3WVRsYWhCNlJV?oc=5",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "日本金銭機械(株)【6418】：今の株価の理由は？値動きの背景をAIが解説",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtSE1fRDZVcVlqWkNqLUlSM1E4YjdDbGRhV1VpYXFrMkl3d1RTSEpDR3JkSTlKd2wtbktpMVJ5U0t4dGRsVy1PclJHRVB4MzJWbkRNT2l1R0ZQMlRrYkJZ?oc=5",
-      "date": "2026-12-25"
+      "title": "【トヨタ・日産・マツダ・光岡】自動車メーカーのロゴに隠された創業者の思いと企業の歩み【写真・6枚目】",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SWjZjN3FWYlllNFlNUEFHUHcyWXlJVkpmNmstY1E2dnp4ZTB0bFYtU3JYeWxlWTM2aGtzT0RNSGVheGhCRmFRNm03ZnJqOEZ2TFlJUnI3QQ?oc=5",
+      "date": "2026-12-26"
     }
-  ]
+  ],
+  "機械": []
 }
