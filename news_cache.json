@@ -1,96 +1,123 @@
 {
-  "金融(除く銀行)": [],
-  "情報通信・サービスその他": [],
-  "電気・ガス": [],
+  "小売": [
+    {
+      "title": "仏パリの老舗百貨店BHVが閉店 170年の歴史に幕",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0T3NxOThndWJxM0tmTmdRUjJNc3BlZXdZZ0JCRUx6ZHpLaldPam1RUmhMUGdYVXFiY2VEWGRjYk90VjlaeHJQTHgwZm5ZcjZf?oc=5",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "特集「流通業界2027年全予測」⑤ 百貨店／国内外の富裕層を囲い込む三つの業態革新戦略を推進",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5memdBd0JpbXVMRXVTY3FBdVpqaDJXQ1NLTDREb0M5SnJ3aDRHa2hzYWp1YjZlbExJV0lxVHd2eUFBVmlJd3ZUTmtBOV9Kdk90WlE?oc=5",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "仏パリの老舗百貨店BHVが閉店 170年の歴史に幕",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpLWdmbXhQVXpYR1Ayd3hpelNBQ2syUjVpc3hDZUtXcm1sZFotTFNweENkR3JiaFhVSENUYWlCVzBmTExlck1JbDRNZ0xfT2FIUHfSAVRBVV95cUxOdzFsVDBRTzNqaDBQMGttZExMZGdwdXd4N1lZZGdhdWhjNnp6NUdERVI4ajU1eXdNY0t4UWRmRXViczEtVlgtdmtzVm9meEdkRFdRWWY?oc=5",
+      "date": "2026-12-28"
+    }
+  ],
+  "運輸・物流": [
+    {
+      "title": "東日本旅客鉄道(株)【EJPRY】：株価・株式情報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oN3Z2OGJ5ODZuQ3piZlB0bUh3YW5YUm95NXE0WDZ1a2t4M2xqTFo4czVQSjZXanBteGxzbkY2bnk4cGtXY0JqRlFmNmNLN3pf?oc=5",
+      "date": "2026-12-28"
+    }
+  ],
   "不動産": [
     {
-      "title": "MIRARTH不動産投資法人【3492】：株価・株式情報（夜間PTS含む）",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93eUF6YkF2Z1JkYkRzRkVnS3JNRXlfN21EaEtjY3RRWWV5d1ZKd3lSWGEzaUdYRUYwdWFzWkZSUnA0SkNnSk82aU5pUFJGcU5ZdkE?oc=5",
+      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
       "date": "2026-12-28"
     },
     {
       "title": "【ＲＥＩＴ高配当利回り】ランキング (12月25日現在)",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16TkNocGpDSkpubzFoaE5YVFFHYW9LTXN6VnRJYXZqRk9jelZVT1RpODdCdWNFMUU1anFIUU5qd1RDUmRxR1RlSC1FTXc4ci1mS09YbnlsOVpYdUZTLW5rNw?oc=5",
       "date": "2026-12-27"
-    },
-    {
-      "title": "J-REITのホテル取得利回りは中央値5.6%、10年債との差2.8pt｜政策金利1.5%下の感応度【2026年】",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa1B2TjExMlRJVGk4cnQwSUNhMnJBVXAwVndnZ19OX2d0a0RUN3RENDE3YmlzX094UWJka0Y3eU10WExEdm9jeXJwc1ljZU9vcEdqT1U0c0V5cXl0SXlIU1dPMmdqOHR4TWY3UjNCRWhuUVFRZnRaUlJLM2t0eEFBWXB3dFh0WTdfUWY0OXNVX1ZIRE9Ld3dfY1VNZzU5c1NRTk91djZSdkZTQQ?oc=5",
-      "date": "2026-12-27"
     }
   ],
-  "小売": [
+  "エネルギー資源": [
     {
-      "title": "170年の歴史に幕 パリBHV百貨店が閉店、約650人の従業員の先行き不透明",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQRVdGYlN6c2FKWmRtWUlFT1NDVU1OdFpld09aTXBnZ3FCaFVxcmZqam02TXY1OXRMOVRmMkJNckRkUGh2a01SRmxWb29tRDNPZXF4SVNVSWNKNHZla0g2Qzk3QnFoNURYeW9uUndfNFJnd0xC?oc=5",
+      "title": "原油先物が下落、米イラン直接協議への動きで緊張緩和期待",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTZWS0Z1WEVUTWlyMUdoemRVWWU5WnRGSjNmWlVYSXlYTFBUMTJTbmhBcHRmWlBEQnBqbm5XVFJYcTFYelBGWW9DWWZxVVRldEFnalRmNHBqcHNpZS1MWGY3bmc2MGlZMkdra014eDJVWEVVRUk5X0VidDdVWi02cXUxSQ?oc=5",
       "date": "2026-12-28"
     },
     {
-      "title": "山陽百貨店に中身が選べるガチャガチャがやってくる",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ja1hiTWtNdGlpZkhGVXBnUDlWQWwxenhxLWxhWk9VekNoMXlMUTdyTGNDR1J2QXd6djNrQ0lHNkpkUkgyRUVQM1dpckxOd3NkcjlOWF9hS0RRb2R3WWc?oc=5",
-      "date": "2026-12-27"
+      "title": "ホルムズ海峡の緊張下でもブレント原油が90ドル割れ…イラン「交渉なし」・供給過剰懸念",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzd2h2ZzNhOUtpOUd0eW1NUzMzY0FNNG9KcGlDQUNCUUF5d0FpUlNsbTlNVEZQRk5zajVOUEFST2dwWTVTUDZzRFdJOGRxTFlKOHNsNnBFb2tGUDNkUkdBYklHNWpCWE1PaEgxMWVCWlVXQVJv?oc=5",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "米FRB、2年ぶり利上げ転換 2027年は原油安と住宅減速が緩和の鍵に",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XRTJYbHUxNGhHeUYybXd1OVRxSGtqLXN0VXJxd3E1Z0Z2UFdJWDJON29LWWFlRDNuWE1LV3JMTTV4dm5zNkxfV1p4X05FS01rakU1cUozc2VIelJmYTIzWXc5WEZkQlVzM29CWEsxSV9qVGd5?oc=5",
+      "date": "2026-12-28"
     }
   ],
+  "情報通信・サービスその他": [],
   "食品": [],
-  "エネルギー資源": [
-    {
-      "title": "【原油ウォッチ】場当たり的な米国の対応、繰り返されるフーシ派のサウジ攻撃…中東情勢は泥沼化の懸念(1/3)",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kc0V2azRkUGJEX1JOVFEzaXhjWGpMR2o1SVdBS3NHYmNTNWNPaUdZVEszM3hrT3l4QjNBbDlNNlpUM1V2c1ozaUV2aTBpbnk3am5CT1RB?oc=5",
-      "date": "2026-12-27"
-    }
-  ],
-  "運輸・物流": [],
+  "金融(除く銀行)": [],
+  "電気・ガス": [],
+  "自動車・輸送機": [],
   "建設・資材": [],
-  "医薬品": [
-    {
-      "title": "アストラゼネカほか注目すべきバイオ医薬品株6銘柄",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45VGJUVlFFcFJXY3M1VEFCeDR5aTZjdno3eTAxUEprM3QxNDJ3ZEZDZ2tNUUMzZE53cHhUSnRHS2VfU1ZUcWtIRTBXQTBIUQ?oc=5",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "シンバイオ製薬(株)【SYMQY】：株価・株式情報",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpLXdnazFVYk9IYmEwbm1TM2lvZTV4UWloWHpWMEpvcFk5WXVwVXlRTnBqSk44aDVDLW5ncnV5WnF5QTVtQWpweG5UZm9Edmkt?oc=5",
-      "date": "2026-12-27"
-    }
-  ],
-  "素材・化学": [],
-  "鉄鋼・非鉄": [],
-  "銀行": [],
-  "電機・精密": [
-    {
-      "title": "株価指数先物 【週間展望】―半導体株の動向にらみのなか、6万円処での底堅さを見極め",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZTFzY0pmakc0ay1tTDJzbUwyRlByXzVHUXdzZmFFbWRoX0JWUmIxMnluWFVLMU5wSjF2SEtwdFNwSjJiVlBFaUZrY1lPRjRSQUl0T1MyWXRCcGdsdG5pQg?oc=5",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "【AIバブルは「まだ弾けていない」】下落続くAI・半導体株は“買い場”なのか 「億り人オブ・ザ・イヤー2026」2位の小型株集中投資の達人が読む2027年相場 (マネーポストWEB)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVV9JMVQ3SmlVYUs0RDNaMXJCRWs2bDI0WmlkazZKMjI1eURwcnR2Vzh3UElRUzZES3MxQzFLWWw2SXVBeUFETGt4MTNkamQzbktYdjRxVEJnd2dubVd1TjRqZE4tS3lZOFhjY3hrUmtHOWhoMEo0d2RwUTNkWDBhbld3VThNQ2pfXzVIWmV3?oc=5",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "2銘柄の半導体株が2027年のS&P500利益成長のほぼ半分をけん引へ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53TVR4ZUlEa2E5b19HcXRncUlRMGdQenRaNS1jSllXVnkzU0ZGZzhHclJzZjVkQ3YwZzhfem5MWnhqcTJmMDBGMXlqWE9YZWJMekF1SGFnQksxLV9neWxTZUI5NWRZOTMtRDk3SXFpemI5b1Zl?oc=5",
-      "date": "2026-12-27"
-    }
-  ],
-  "自動車・輸送機": [
-    {
-      "title": "【トヨタ・日産・マツダ・光岡】自動車メーカーのロゴに隠された創業者の思いと企業の歩み【写真・5枚目】",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JQW5vWjQ5WVk5UGRCaUVOenVuQXVJQXNjcTBza0pTUTNyUnIwaFEwY1pSQk84ZmFVYWFaRGhZMjVRbG5kRWthOVlHd1IxanItanRUbTFTMlBJZw?oc=5",
-      "date": "2026-12-27"
-    }
-  ],
   "商社・卸売": [
     {
       "title": "箱根駅伝〉卒業後は総合商社へ…エース工藤慎作を擁する早稲田で、なぜ最難関・政経学部の“一般組”小平敦之が主将に？「俺だって名探偵」に込めた思いと競技人生最後の大勝負（集英社オンライン",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenlRTTQyU0cxbm9ISC1aZHYyRy0zMlBkV2lfYVVERnZHZzdWTjN1X0xKS25BcmZwb2RlQTdhNWVLNEQyVWNYSFlqb2R5TGhUV3VzSms4bkFjeEY5Q2FCZVFoSlNNQk9ZODNmNFpsU0hyYklteldFMWJrUnpDU01tandiYUNTNFVU?oc=5",
       "date": "2026-12-27"
+    }
+  ],
+  "素材・化学": [],
+  "電機・精密": [
+    {
+      "title": "前場に注目すべき3つのポイント～半導体株の底堅さを見極めつつ、2027年の成長テーマを探る～",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hZUMyb0x3VGV5NGlVa2kwNXNzY1NKNkhhLTdReUk3VzFLWnN1SDl0Tm1ZNHRiTHFQLVZudVNSc1FCU1NwWHJPVmZiZjBicWN6WDNpRDR5YWtsT2RWNlg3bA?oc=5",
+      "date": "2026-12-28"
     },
     {
-      "title": "〈箱根駅伝〉卒業後は総合商社へ…エース工藤慎作を擁する早稲田で、なぜ最難関・政経学部の“一般組”小平敦之が主将に？「俺だって名探偵」に込めた思いと競技人生最後の大勝負 (2026年12月27日掲載)",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyN000bGxpdk5DRFMwQ0tsRjRVMUI1OGhqR2ZxSVpJOHJUMFY4TnYxckMycWVwZzFQNVFhaUhJRlVLMW0wMzl2b3EwRTJOODI5NmF3dmlaS2Nydkd4NHc?oc=5",
+      "title": "【日本市況】半導体株安で日経平均一時6万円割れ、円と債券もみ合い",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZcnNBS1Rha3NZZHhHekNTOVB3aEQ3Nk5vT080RGlqZEF2c1hOM3dQLW5rMWE0QWVXNGtLMkI4Q0VibFFlcHdTblBKb1htcWNIX0kwYWNWSVR3a0p6ODVfTGVGZWlobUk?oc=5",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "読売３３３は１・８％高、日経平均は半導体株下落で０・４％安…１２月２１日週の読売３３３分析（読売新聞オンライン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4bWZFMXBUUDdJcWdCbFk3NWFLb0d4ZjlPWW1yeHlEUEpIRW84NDV3WC1LT2hMdmg1X1QtaENpZzVwTDc3QnVsLXRjTS1URGZrTFcwdF9OWkMzTTVmSC1aZzJtWW9iNTBtWVdBN1Nxd0tCMkJLSnh6MVBEMTFNWEk?oc=5",
+      "date": "2026-12-28"
+    }
+  ],
+  "鉄鋼・非鉄": [],
+  "銀行": [
+    {
+      "title": "「第4のメガバンク」は夢か幻か 26年、地銀ドミノ再編時代に突入",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzRWYxQ01mbzhEeERNR3VWUnU3ZEFaZUdCdFVJSmdjcnNWWmp3VEJUWTNGeW9oVXBkVnV6dlZDQ3BGZGdZMFU4UWVVRUpabHFSdkd2V05sV3k4OEhqanpFcGtUc1E1c0l5M25fUw?oc=5",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "iPhone X、おつかれさま。メガバンク3行がiOS 18未満への対応を終了へ",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hOGNfZFRzQUlpOWVsWWJpUERPdF9Qd2g2dXBsaWtmcU53R2o3UmlFblRKQnd6WjZReldIUXYxZ1lBeXhXaGpjQUlWejBxdEZORzVoSGkzWDBiOF9BM25rcU9VMVBTOXNCOC1lOUh0UHE4MDNiTFY5T3R0aGQxZw?oc=5",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "３メガバンク、ＡＴＭ共用化頓挫 みずほ合流見送り、流通系と連携",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DSmxuZVU3OUZGd3FBd3V6RUNXaHpMbzJrTDVrSElWcVhwbThRZUlmcU1YaHhrVnczcFJQcHpIbHViazRiaW9xUk5qYl96QlNvOTM0RFppeV9iQmNVY1p3SnZjSHo?oc=5",
       "date": "2026-12-27"
     }
   ],
-  "機械": []
+  "医薬品": [
+    {
+      "title": "シンバイオ製薬(株)【SYMQY】：株価・株式情報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpLXdnazFVYk9IYmEwbm1TM2lvZTV4UWloWHpWMEpvcFk5WXVwVXlRTnBqSk44aDVDLW5ncnV5WnF5QTVtQWpweG5UZm9Edmkt?oc=5",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "アストラゼネカほか注目すべきバイオ医薬品株6銘柄",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45VGJUVlFFcFJXY3M1VEFCeDR5aTZjdno3eTAxUEprM3QxNDJ3ZEZDZ2tNUUMzZE53cHhUSnRHS2VfU1ZUcWtIRTBXQTBIUQ?oc=5",
+      "date": "2026-12-27"
+    }
+  ],
+  "機械": [
+    {
+      "title": "リックス(7525) 「電子・半導体」「工作機械」の好調が持続。通期計画を上方修正し、増配へ",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rc0VpOWNuWTA2TUdqQ0FZMkNWdlIxa1JkaFVFZWdiWk9TZUU0RFJmZFQ4SGpzcmlqTTVxLUM1bkRTSWlCSFpodVc0TjNQM084VUxsT1hR?oc=5",
+      "date": "2026-12-28"
+    }
+  ]
 }
