@@ -1,55 +1,5 @@
 {
-  "電気・ガス": [],
   "金融(除く銀行)": [],
-  "運輸・物流": [
-    {
-      "title": "川崎汽が一時５％超す上昇、米キューバ攻撃で海運株に運賃巡る思惑買い続く◇",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tYnljNkotZlpYbEt6LXV4eGh3WXlVYllqNWlvRV9TWE5hX0t5VU5FcWRXRmhJN2I5VlBybThVb3RoSDliTmVBWFhMMzNjdU1CRTNNTmFmWU1RWFJRWldn?oc=5",
-      "date": "2026-12-30"
-    }
-  ],
-  "情報通信・サービスその他": [],
-  "小売": [
-    {
-      "title": "【年末年始の百貨店】「大阪の初売りは何日から？」近鉄本店と京阪守口店は1月2日、阪急・阪神は3日（LIMO）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SX1BlZFlZLU5BT1Z2RUpUMlNWb2JvdlFIRWhxWXJ4ZXk2WllYNlhWb3FlTDJUR1ZVYi1tSmFhOEZlTHJhcm93MXEtRVo0SzV1SEFac0RYaUQtVFZLZ0RLMGRLcHVDQVFDbmJOYnRIeGtjS1NBb1lqNWw2di1yYTg?oc=5",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "年末商戦ピーク 奈良県橿原市の百貨店、食品売り場に長い列",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42MmtTQzJhakNIdEVCNGxnUkVGdmdLV20yRkVkZFZDZTEtR0wxVHk3SjNiRTRzbzB1Wm1LUHVsbXZnYVNBb1ZKU1pjb3hJZjdBdWJ5OUtZYS1WbndUVWtv?oc=5",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "2027年1月2日(土)から『新春初売り出し』スタート！注目の福袋は、お菓子･惣菜･食品、服飾雑貨、コスメ、家庭用品など多彩！『冬のクリアランス』開催＆未年の縁起物アイテムも！ながの東急百貨店＠長野県長野市",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PVTYzekYtQVo3R3lhSEJPVS04b3p6cVJaOWZ2dnhXWW1jREhOaDhSRjY0QkRKT056OGsyVG5nTlRyUnloVE4xa1JJamNZZw?oc=5",
-      "date": "2026-12-31"
-    }
-  ],
-  "エネルギー資源": [
-    {
-      "title": "原油は３．２６％安＝ＮＹ原油終値",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91a3hFUnJQbW5jN1pzR1RlakdGZG5ZTmRuYjZfUmNDbkV4c1ExTU1OcDJNTjZQdUxGc3QydU5ERGI3WWlkM0h0YQ?oc=5",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "大納会、初の６万円超 ＡＩ・原油高、乱高下の１年",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zSEZtYWd1S19DR1owbjFrTlp1ZzhIQWM0MW94c2YzcWVTcWhLNzlPWW1DclVDODN0Y2VPbnFwbkhHRUNHMGM2ekZYUktyZHFqamJNanVtU1JqMUg4?oc=5",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "イラン戦争による原油価格への影響、的確に予測したアナリスト",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTlMVWlRSy1RRDdxdHBuUE9SaUFjS0pTYWlWbWtHTk5hWlY2cjJ5Y0V5RUI2dmRPN3FvSk53WDBnZEI0T2FXc0hCUkJCSEl6TFI3dkJ6MmY2anZDLXgtVFAzX1Vuc2I0MEZuM3NFdERDOHNMSDJfcDg2bGNIbmh6dGJLUWk4a0EtbFQwSWRFWk5FSE9ET2hBZlV6MDNoUXVVajl3SnZHMzYzZ1NVU0RPWXgyNlA?oc=5",
-      "date": "2026-12-31"
-    }
-  ],
-  "商社・卸売": [
-    {
-      "title": "AmovaETF 日経商社株トップ10【717A】：株価・株式情報（夜間PTS含む）",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5UTBGV0JzX0dfb1poVTdYbmtTYU9LQW9VdGhiQ0lwTl9saTBJT0ttc2tiT0lBUkUxTmQ5UjFGS2pxNVA4X3JzYVJHOTRBOC1uU2c?oc=5",
-      "date": "2026-12-30"
-    }
-  ],
   "自動車・輸送機": [
     {
       "title": "トヨタなど自動車株が堅調、１ドル＝１６２円台後半の円安基調が継続",
@@ -62,19 +12,57 @@
       "date": "2026-12-30"
     },
     {
-      "title": "日経平均は続伸、自動車株や内需関連株が相場を押し上げ",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWUJhY3N2LTVzSWVCNTNxbURkSjZzNGRuT09FYVk5OFItY1dVd0FHUnFJQnpkQWluU3FkRFREOEo3RUxFMWdYaDhhWVV0TTVxVnVmODJwSU82UHh4SHc2RWJfNWQ?oc=5",
+      "title": "2026年振り返り、日経平均は4年連続上昇で21％高 AI関連の上げ目立つ、一部の小売り自動車株が下落",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sRURkV2d1WWJvWDkwbnVkNVlJMGh3YWlpQ19BYmFpOVQzWG12a3d3b092MXhzTlRrN3g2aWtaTktDZ2NRc1A4dFVCMDBwaUpfSlhSQmM3YmwyQQ?oc=5",
       "date": "2026-12-30"
     }
   ],
-  "食品": [],
-  "医薬品": [
+  "運輸・物流": [],
+  "電気・ガス": [],
+  "情報通信・サービスその他": [],
+  "エネルギー資源": [
     {
-      "title": "シンバイオ製薬(株)【SYMQY】：株価・株式情報",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpLXdnazFVYk9IYmEwbm1TM2lvZTV4UWloWHpWMEpvcFk5WXVwVXlRTnBqSk44aDVDLW5ncnV5WnF5QTVtQWpweG5UZm9Edmkt?oc=5",
+      "title": "原油は３．２６％安＝ＮＹ原油終値",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91a3hFUnJQbW5jN1pzR1RlakdGZG5ZTmRuYjZfUmNDbkV4c1ExTU1OcDJNTjZQdUxGc3QydU5ERGI3WWlkM0h0YQ?oc=5",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "イラン戦争による原油価格への影響、的確に予測したアナリスト",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTlMVWlRSy1RRDdxdHBuUE9SaUFjS0pTYWlWbWtHTk5hWlY2cjJ5Y0V5RUI2dmRPN3FvSk53WDBnZEI0T2FXc0hCUkJCSEl6TFI3dkJ6MmY2anZDLXgtVFAzX1Vuc2I0MEZuM3NFdERDOHNMSDJfcDg2bGNIbmh6dGJLUWk4a0EtbFQwSWRFWk5FSE9ET2hBZlV6MDNoUXVVajl3SnZHMzYzZ1NVU0RPWXgyNlA?oc=5",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "原油先物は続落、米在庫の大幅増が重し－船舶への攻撃は材料視せず",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ySDcwU1VsRTExenVYbm9UZU12aDJwV1VUSVYwdVNrak5ycXAyVF84ZGdIeHZsMWhVdWk3b3BNLUtHVDE5dUpLTFlkWG1XNy01YWpJb1ExNGtDYkhfVUxhVXVJVmIzX2NuSWw4R0Mzdy04UVRo?oc=5",
       "date": "2026-12-31"
     }
   ],
+  "商社・卸売": [
+    {
+      "title": "AmovaETF 日経商社株トップ10【717A】：株価・株式情報（夜間PTS含む）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5UTBGV0JzX0dfb1poVTdYbmtTYU9LQW9VdGhiQ0lwTl9saTBJT0ttc2tiT0lBUkUxTmQ5UjFGS2pxNVA4X3JzYVJHOTRBOC1uU2c?oc=5",
+      "date": "2026-12-30"
+    }
+  ],
+  "小売": [
+    {
+      "title": "新年へごちそうを準備 札幌の百貨店・市場にぎわう",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15eWMyUGpnNU5Cdm5ZcDZuaXNMczJ1NjJTVUdyb0VNTjJxSGtSOEpqSTJEZXVRLXJzYnNhY19GcGl5cy1KeGpYakZTdlMwQ2Q4cXlsWWlfaEZKQQ?oc=5",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "2027年1月2日(土)から『新春初売り出し』スタート！注目の福袋は、お菓子･惣菜･食品、服飾雑貨、コスメ、家庭用品など多彩！『冬のクリアランス』開催＆未年の縁起物アイテムも！ながの東急百貨店＠長野県長野市",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PVTYzekYtQVo3R3lhSEJPVS04b3p6cVJaOWZ2dnhXWW1jREhOaDhSRjY0QkRKT056OGsyVG5nTlRyUnloVE4xa1JJamNZZw?oc=5",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "【年末年始の百貨店】「京都・神戸の初売りは何日から？」ジェイアール京都伊勢丹は1月2日（LIMO）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jcVQ0eTR5OFJSX0JsZVBMdmZ0OVNKRE1qS1VXZkI1MzVzMzY3STliZFJTYkxhaVgxZkNWbWRMQzVSS0NwOC1FRTJmSTczc2dpRUVXbG8zVEJWbVVPLXNOMmRlNkRoeVFsOERqanhBMzZ3NEhaYk9YbFFIM1Q3aDg?oc=5",
+      "date": "2026-12-31"
+    }
+  ],
+  "食品": [],
+  "鉄鋼・非鉄": [],
   "素材・化学": [
     {
       "title": "シティ、JSR買収懸念で三井化学株をニュートラルに格下げ - Investing.com",
@@ -82,8 +70,26 @@
       "date": "2026-12-30"
     }
   ],
+  "医薬品": [
+    {
+      "title": "シンバイオ製薬(株)【SYMQY】：株価・株式情報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpLXdnazFVYk9IYmEwbm1TM2lvZTV4UWloWHpWMEpvcFk5WXVwVXlRTnBqSk44aDVDLW5ncnV5WnF5QTVtQWpweG5UZm9Edmkt?oc=5",
+      "date": "2026-12-31"
+    }
+  ],
+  "不動産": [
+    {
+      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "注目が高まる【REIT】高利回りベスト30 ＜割安株特集＞ 12月30日版",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ybnYtQXRtZnhhZFdsSy1xaml0dFh0OE5qb25EREdfbll1V3l5TVhfV0FadzhmQXR2MFUzQlh5anR3S25UNFJfb3Z2elQxbHJVQTdHWHN1aEtDYVpSU01hcQ?oc=5",
+      "date": "2026-12-30"
+    }
+  ],
   "建設・資材": [],
-  "鉄鋼・非鉄": [],
   "電機・精密": [
     {
       "title": "半導体株が乱高下、AIから非AIへマネー旋回 裾野広がる日本株健闘",
@@ -91,38 +97,31 @@
       "date": "2026-12-31"
     },
     {
-      "title": "市場ヒートマップ：航空株が主導、半導体株は足踏み",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOU5TTG5ldndjdS1RZU9JZWZZajNfRk1NOWRFbi16VFc1ZFpTQTFHYVc3S0wyV3Baa0pvcUNzREZ6dTgxN0JRSm4weWdDOFExQ1Z6TTBTZUNlUUpWNHhqNjJEQlM0eTZyTmJJYnk3RjJQMnJrNEZEV2NtaGhSTURKVnlZTnFlcXl3bTFaN0s0MUt4a0JfS0sydEhEaC1tVGZPTVd4Q0J3?oc=5",
-      "date": "2026-12-30"
+      "title": "半導体株が指数を押し下げ、原油は1.8%急騰",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX1lGb0hYQThteHJhYTZWOGs0TW1CN25iSmFvMXRjMDhuaW1NLTEySnNXOUNjdWZ2Zno2QXJSNWIyRDdveV81Zzg2MGxwVXNuRnUxQVU4YUhCTkdhcktDcTF6Y05SbGs1ZERYMU1Tak44Z2dUVmF3X1JyS1M5eThPSVhadlByY3BxOEZKcW4wQXFCN3N4a3NMaGR5OXdQdw?oc=5",
+      "date": "2026-12-31"
     },
     {
-      "title": "【日本市況】日経平均が反落、AI・半導体株安いー円は162円台後半",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90cWVEU2VJM0RTazNuY01CSGlndVJCZldfcmJBY0pWUUJMVFVPX0RuZ08tckJ6T0JKRFRoLTROeklGeV9xeHVIYk5GNGhkNW84ajZfQzZNNWlJTmJLcjRNWDFoeTZJZEk?oc=5",
-      "date": "2026-12-30"
-    }
-  ],
-  "不動産": [
-    {
-      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "注目が高まる【REIT】高利回りベスト30 ＜割安株特集＞ 12月30日版(株探ニュース)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbVY2U2NXTTE0elczSEJ6N0sxMjVyUkpRNGZIUmUxNGJ1T3lFRmtNOUpXSUpRMS0xSDdxTTZpakZPcXJiZW1GSW5sbEpTSXNaSWNiWUk3UzFEeDhpT056bVN4RG92UE15WUpLaG1TaU5YdlJuaXB1TUdmU0FPcnNJU3JJVHNLU00?oc=5",
+      "title": "【先読み東京市場】NYダウ続落し25ドル安、半導体株の売り優勢 ナスダック続落",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NQ2o4S0l0anZSc2NReXBla2h5ekVBSVlDYmd4WUVLR1I1VGNreWxxakp0anZSMjF2RndWaWpTY3VoVlE1RVEwQ0ltTkcwdk80cWxicQ?oc=5",
       "date": "2026-12-30"
     }
   ],
   "銀行": [
     {
+      "title": "3メガバンク、インド進出加速 三井住友は国内6位イエス銀行の買収発表",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8weldiQmFzMVJRVzRBU2N2b2ZxbGhJRllWdldrdGRVWWNXQVFYTWlGbVdqS3NWRE1zZXc3YVNTVUstTzJBTFFWeThwYmZUbjF3VE5teEcwTXRNZVBEalJNamVnSWQxdHgx?oc=5",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "3メガバンク、インド進出加速 三井住友は国内6位イエス銀行の買収発表",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HblU2Q0tqeFB0OXpocG1NNHJtVEdVcm1jaGdJc3pLR09MMC1hVTJKZWtKWVdTN011NURheFhUWUdXYXdvNUZVQUwwZFpZdFRXSEVYTnVCS29tT1VvSXkyNVFqclN2c2JpSGN5b194aDJKUQ?oc=5",
+      "date": "2026-12-31"
+    },
+    {
       "title": "３メガバンク、ＡＴＭ共用化頓挫 みずほ合流見送り、流通系と連携",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd3FEZjBXYXVrWTJwanh5Tk5LdFNJUDdYR3BROGR4V1BVUk9xWWZZamdnR3N3TEktWFhjSjVLTU4yS1Y5NmlGaVRDZ0d0VkRrc2pfLUdXRVBYX2ZGSWdDTi1BQjZ3ZDg2TXlsc3FJLUxpYWEyd3MwaEtIQlhwR1Nyd3oxREU?oc=5",
       "date": "2026-12-30"
-    },
-    {
-      "title": "伊藤忠株が8年連続上昇 6年連続はメガバンクなど金融目立つ",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1icFRBczVhbE1jQ2tCWnVLenNNUDZXLVpLVlZRVjV1c2p6eEJVRXN5TkZUSzV5SlRrNHRXcnpoWnREbG9senRoRFB3QWtiOEpDZGlQeHJRckhEUWxoa2VyNk5JaS1hVGJkMWdqSQ?oc=5",
-      "date": "2026-12-31"
     }
   ],
   "機械": []
