@@ -1,98 +1,143 @@
 {
-  "情報通信・サービスその他": [],
-  "金融(除く銀行)": [],
-  "商社・卸売": [],
-  "運輸・物流": [],
-  "自動車・輸送機": [
-    {
-      "title": "自動車株は取引時間中に幅広く上昇。広汽集団（02238）は2.85%高。中国国際金融は、乗用車の下取り促進政策が国内販売を押し上げるとの見方を示している。",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWkxPUlA0WGxCbzdkMkRSZEJzQndtVGF3Nl90ekZmaWpRU04xV3kwbFA1ejQ5OEs0ZnBma3FVNWFMcjUyakdKSHBSNGNMOHE4NEdsRlFRM2ZPSkJ2U1NONXRCckVpblMzZlF3MFJPNlVRTnh2SzlsakU3eC1FTU1JWlF5d1BsX2lMd25wRk9ORVhrWVl1MDNnaXhtUGZUc0ZwU0ZUSmFDTjV2Wm9W?oc=5",
-      "date": "2026-12-31"
-    }
-  ],
-  "エネルギー資源": [
-    {
-      "title": "原油は８０ドル台に急伸＝ＮＹ原油オープン",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzWGRMYVhjeW9tRU9CZWkyZUtLUFlLbkI1VGRPazNtUS1LVVVJclVMR1FwRW9IMFE1US1leERlYUxaTjQ5Y2xBNw?oc=5",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "日本の11月のサウジ産原油輸入、全体の30%に上昇",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPLUdNMTBqdTVJcXY2Z096SXhrd1dOdEZVWU9zRkU5YUdFQkNpS2g3SFVJbHBmd2Z3ZmZCVHZ5aW9iZHVETXRCdU02X0x4WHlpdzdSX2JIOGI4ZUdfTmtWNl9ZZll3YmpzbGRUUDU4X2FCS05BcmdsNy1aYUlvcG1pYjVGMU15NDlCMl9CalhWVWJXdmg4cFZqSUx6OXNRaGszck9oV2pQNmtuOUdralJMQTJpRmtEeGpkWVRZT2RFLXg3SGp2aG1OU3JuYnpwWkdKYTdFWXA4aHpyY1o5S0Z1dTRiTmVVV3JFeVpFQWpBTVNibnR5aFI4b1ltUXpaWGZVeGlGQ3VHYW9PQUZRQWJLUzdxRG16RVJYR3JwN1ZvUEgyNUNUeUZvZDhiMkNyVklVMzVnLVNaS21RcDNt?oc=5",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "原油急伸、トランプ氏がイラン攻撃再開検討の報道で－ドル上昇",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lWGZkaXpObWJNMnpJelY3S1VwNlBadlRPdHVScnljbXVleHJqaEZONnVwcWRjOG10M3JaTXlEZDFmLWdFUkgwaGhxaENNRVl6dXc0eTVCRWVjYVV2bkg0MDlmYkdtV3c?oc=5",
-      "date": "2026-12-31"
-    }
-  ],
-  "電気・ガス": [],
   "小売": [
     {
-      "title": "【年末年始の百貨店】「京都・神戸の初売りは何日から？」ジェイアール京都伊勢丹は1月2日（LIMO）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jcVQ0eTR5OFJSX0JsZVBMdmZ0OVNKRE1qS1VXZkI1MzVzMzY3STliZFJTYkxhaVgxZkNWbWRMQzVSS0NwOC1FRTJmSTczc2dpRUVXbG8zVEJWbVVPLXNOMmRlNkRoeVFsOERqanhBMzZ3NEhaYk9YbFFIM1Q3aDg?oc=5",
+      "title": "【年末年始の百貨店】「九州の初売りは何日から？」6店のうち5店が1月2日、大丸福岡天神店は3日（LIMO）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CdlRoUWlJU29JVmJuNTR1NERQcVlHUGRFQ0lrc2xuVnVURXoxajNJeFNiX3FEVXQyVEZEUGN6OWx6RzFYWmZuV3NOcU96M25PdUN0OE9EdmV4N2Naa3p1NnhtTFBySDdzYkIzSEhnclhqb0ZqS0FFZ01jaFFmWGM?oc=5",
       "date": "2026-12-31"
+    },
+    {
+      "title": "2027年にオープン＆営業終了予定の商業施設・百貨店まとめ",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Oa2VqMDdxVTJZWW1YTFpVYTRpSFE1TGsxSkRRUXRtYXh4TmY1Y1l2MkJFbFB3aEdPbkVFaFMzZjlNN3VJVndZUGxBME9EbzZ2RW5CRHNvcXFzZkN1VlRFR2FLZnNuT28?oc=5",
+      "date": "2027-01-01"
     },
     {
       "title": "初売り2027はいつから？ 元日はイオン・ららぽーと・プレミアム・アウトレット、百貨店は1月2日・3日 Amazonは3日9時から（12月30日時点）",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BOURSLXE4c2VvUWVOSWNqd2g1dVlTQ3VqS3ktU0pCVzBsbHdDcHI1TzJWLVAxTDhkVnJxdkc5UVhRaTRNY3ZOVnpnd0M1QmczU1c0T0ZTNA?oc=5",
       "date": "2026-12-31"
+    }
+  ],
+  "自動車・輸送機": [
+    {
+      "title": "トランプ氏の中国車15年輸入禁止で注目の米自動車株3銘柄",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLR2xYd29pRmlJUXFDYjk3aUtPVlFOUlpBV1p0X1FOdG5xWTV2bEFSRUh5cVlXaEdfTndoYV84M3dhZVBfSHo3WURkSG9oVkE1UGZ5UWcwM25Nb1phTGtYTXZR?oc=5",
+      "date": "2027-01-01"
+    }
+  ],
+  "情報通信・サービスその他": [],
+  "運輸・物流": [
+    {
+      "title": "【2027年あけましておめでとう号】青春鉄道（株）｜カドコミ (コミックウォーカー)",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5NbEpLcEJpTS1TMmRrUGswSmROWkhIaW5pUW1Xcmx3MHNDUkJDVFpZWDVTOUgwak5fMFh3?oc=5",
+      "date": "2027-01-01"
     },
     {
-      "title": "新年へごちそうを準備 札幌の百貨店・市場にぎわう",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15eWMyUGpnNU5Cdm5ZcDZuaXNMczJ1NjJTVUdyb0VNTjJxSGtSOEpqSTJEZXVRLXJzYnNhY19GcGl5cy1KeGpYakZTdlMwQ2Q4cXlsWWlfaEZKQQ?oc=5",
+      "title": "川崎汽が一時５％超す上昇、米キューバ攻撃で海運株に運賃巡る思惑買い続く◇",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0dDY2txVXh3bkFWZ3pSSTRKQllLRFp1cDc1XzU0eHh3UU1XVkd1bDhtM3FvOXM5R0djV25CYWdlLTlHMEZXazJMZzdWQTltR0FsSHBlZUtsYklLRk5lZThfZWRucjczZVhSX1R3RlpBeHJHNExrZDB2S0VMcm5fRGhvN05TTlJ6QU13?oc=5",
       "date": "2026-12-31"
     }
   ],
+  "商社・卸売": [
+    {
+      "title": "三菱商事・中西社長がファンドと総合商社3つの違いを熱弁「単なる集合じゃない」、過去最高益1.2兆円へ飛躍する原動力の正体",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05V2xBdDNsYTRZMk43NTQtNTdia3Q3czNUamdtQi1FQVFMNHRwa3V1RVJhejN1MTEzV21ZTVlsZTdmVXNnY0VGaE1sbEg?oc=5",
+      "date": "2027-01-01"
+    }
+  ],
+  "金融(除く銀行)": [
+    {
+      "title": "米医療保険株、コスト管理改善で26年高く終了",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmeW8yM2Y3elhxVXBFLTQwSHJGLVM5MFh0SlVWaXZqQndXUzlwb2htM1lmUjBjZHd2bTVIaWEwbjhnTExpR2dmX0JST3RKX251NFMySDFqNUdTeGRjZVluQmJpazJaSDZ6UlczSHFBYnJIN3N6enlzMw?oc=5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "アメリカン・インテグリティ保険株、フリーダム・ブローカーが「ホールド」評価・目標株価31ドルを設定 - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCMzg5RmtSd3k0Z01SSGd6aFpYUGNHaTdGYkpqNUg2dm41alhCX0luVTdTOEZnUURUdmFubVp2c1d1Z2otcUQ1WklxSmpDanhJU3Y3NUZfVjhIVU5RREFialhiWkRFZ0tIQjQ2SmRiZDhKbF8t?oc=5",
+      "date": "2027-01-01"
+    }
+  ],
+  "電気・ガス": [
+    {
+      "title": "2026年、米電力株上昇へ 需要増追い風",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vYmtqUlZoX1NnNGNhTXVRZUR1TWNTWDRCSFB6WGRkcXZncmFZb0otRG0ta0Z3SmFXVTRUNWo4NzdrWUFZS05sOWpjTlV6Tm1vT3dtbF9hWFphZ3JFeklDZElWSUE0TEVOMWJTbTExZEpJMFJvQlFVWg?oc=5",
+      "date": "2026-12-31"
+    }
+  ],
+  "エネルギー資源": [
+    {
+      "title": "原油先物急伸、北海ブレント7％高 米のイラン攻撃再開を警戒",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQal9mQWY2bVFQWnVvdm9aOXlaQ2pUMFdmdEhVbFBWbmQ4VDVKd3BoZnlsNnpFbHlhQV9SWVhjSmxRMk5vNzFvc3loMmhXaUtWY1ZKUmlPM1JEZWRKRUt1X2M1S2dZek5UUDBxcjdYOVlIOEVtSDlWVzB0QTFGQTJRYmtzNA?oc=5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "【原油ウォッチ】2027年の原油価格は70〜80ドルか、再び100ドル超えか…「サウジ・リスク」に注目すべき理由",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WSVlCa0ZTZnVva2Jvbi1aMW1QbG5abUNzbWhna2lTNFRiUF9NOEdfeW5TajlJejllWUhEYXMyWVB2TGVWZWhZRmpJZkoyQWkyd3BTMDZ3?oc=5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "NYダウ続落し441ドル安 原油高と金利上昇が重荷、イラン情勢警戒",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hZzJDQ2hwNkc1N0MyMk1rdjhrcF92RmRGMlU3RTQ1RHk4SHcyX3lxRkIzVmFiU2NWX25EY0w5VjVjMHF5YWNucmlEMVhmUW5jWFd0Ti1jVjFFOGtmd3R6MEF6YUg2UVpWdlE3bg?oc=5",
+      "date": "2027-01-01"
+    }
+  ],
+  "食品": [],
   "医薬品": [
     {
       "title": "中外製薬(株)【CHGCY】：株価・株式情報",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCVnA4UjRCanhXVlZnUHJHU3c5ekpPdGpZTjd5QmYtdnQyd2Y1NzNJX1FpVjZFZ09zYjRTSzlzSlU2a0lNdksySUxhaU9WMFp0?oc=5",
       "date": "2026-12-31"
-    },
+    }
+  ],
+  "素材・化学": [
     {
-      "title": "シンバイオ製薬(株)【SYMQY】：株価・株式情報",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpLXdnazFVYk9IYmEwbm1TM2lvZTV4UWloWHpWMEpvcFk5WXVwVXlRTnBqSk44aDVDLW5ncnV5WnF5QTVtQWpweG5UZm9Edmkt?oc=5",
+      "title": "住友化学(株)【SOMMY】：株価・株式情報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1aXQ5eVBaWmlnRGpmNElxd082WlVTLU1LalB1Z2RlazBIcjF2WWRXd3pnNXk2bDRBLXh3STJBNEc2ZTZ5ZUJBajB5SnFTT1Fw?oc=5",
       "date": "2026-12-31"
     }
   ],
-  "素材・化学": [],
-  "食品": [],
-  "鉄鋼・非鉄": [],
+  "建設・資材": [
+    {
+      "title": "新春TOPインタビュー2027・ゼネコン(5)竹中工務店 丁野成人(ちょうの・しげと社長)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xNGxqWDAzd08zeXdqWHlrYThCN1UyTmlCcUMycDBGZmJVSFI4a21kYWJydjVmZmdRR3RBcjd1dGFNQ1JYaUgyM094VmNIbUhlMjFLd1pMUUk?oc=5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "新春TOPインタビュー2027・ゼネコン(6)五洋建設 清水琢三(しみず・たくぞう)社長",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBka29Qamx6ZTFvdlNIRjNxOFZLcUw5dGxpbzhWSWhUdEdRTDNTcWE2NWZlWjlmdVFpRkJJRm9iVmtMWGtidHAxd2FpRW1hQnZj?oc=5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "新春TOPインタビュー2027・ゼネコン(3)大林組 佐藤俊美(さとう・としみ)社長",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaVXdlekpUSmpiMWV5M1gtMDk5R01SdGZNUXFZZDJrQ2ExakROOGVPR2FfZ2F6X2tVeHZ1djVlekRYYjdHX3NySWF6SW1seW43?oc=5",
+      "date": "2027-01-01"
+    }
+  ],
   "電機・精密": [
     {
-      "title": "台湾、年末株価が最高値 AIブームで半導体株上昇（共同通信）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Tblp0U0tEZGd4cml1cFg0ck82eEVIRm4xd2daNHpOWlBxQXZaWUJqZERKVUh3dnhnQWx6VHdSaFVrMGtlV2htbkR3VWdibmJvZGNWbmRlTkY4ZC1GM2NFSGl1dFRvbG9pT0lUakluMDlmRGJoSjVPVldKZnpCRWM?oc=5",
-      "date": "2026-12-31"
+      "title": "半導体株は好決算でも売られる…ファンドマネージャーが11月にすぐ買わなかった理由と、銘柄ごとに変える「買い時」の目安",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10VHFtbVNyMEIydTZJQ2N2ekV1dnlucGIwVk9uajZSUUoyWUdiM3pjNnR0QUltRjNWNlQ2T3hJZEFGUzBpcm9yMTFNaG05REk5bGpWWGNOZnlmeW1UWDJfZUxObzZwdy1rNUF5bVZncnI1bFdfdVVlal93bzlSVU0?oc=5",
+      "date": "2027-01-01"
     },
     {
-      "title": "日経平均、半月ぶり6万円台回復 AI・半導体株に買い戻し",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAySVNadm9RZWxQdzM2dHFIRXpSN01QdVYwUW1yNExRVmFsbmxaR00tQzJYQUFWNDlKb1VVdWR5UnBrbUxHbndkeUZESjVNdDNzTDQxMzJQc0c5ay1JcG9leloxY3dmU21vaTBpZlh1T2duR3RX?oc=5",
-      "date": "2026-12-31"
+      "title": "【日本市況】162円後半で円膠着、介入警戒－半導体株高い、債券下落 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WcDlJOGVQQUVHX2p6d1o1RTVIWTdMYW9JVndWaG0yUXJsdTFzUUdSVFVoSUZlNy1KZXRKdFNOMDVRMjhDdHJxRFU5M0ZqcDV3Z1pLaWlUTHh1SlFFR0VRTWEzS1BpcG91QThnMjNoLVR2bWVhejNPcGRyMWg?oc=5",
+      "date": "2027-01-01"
     },
     {
-      "title": "台湾、年末株価が最高値 AIブームで半導体株上昇",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YZDVPQXZUTnFvbWdFNlBoTGM1S2U5SnRiWkMzcklNcmh2ZWNBaHVaYWJ6bXBSWXVrZFpHRjRJVXdzSEowbktsa01wTQ?oc=5",
+      "title": "台湾、年末株価が最高値 ＡＩブームで半導体株上昇",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmVVRVT1hrd2dKT19BLVRkUFRzTXpESjAwTTRKeC0xNXZCdWdnMjBpU3hSdlRPZEpQYldHRWxUUzlxSkl2cGlPMk1qSmItLUMtcFJXMERsbVM?oc=5",
       "date": "2026-12-31"
     }
   ],
-  "不動産": [
-    {
-      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
-      "date": "2026-12-31"
-    }
-  ],
+  "鉄鋼・非鉄": [],
   "銀行": [
     {
-      "title": "3メガバンク、インド進出加速 三井住友は国内6位イエス銀行の買収発表",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WQlVPcmlKdEN3SFVXN1FlZTJfRGZ2N2xKM2p6RmtsbFJvZHJycmNsMXFsV2ZZdXAwcVRxMkVueHpsank4dnlEdXB6NFFianVsNlU4MGR1U0c0ZjA?oc=5",
-      "date": "2026-12-31"
+      "title": "中国A株銀行株の2026年総括：上場42行の約8割が上昇、青島銀行が51%高で首位",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aWHZ3NVVGcDl1eXRwdnZsckE1cVl5RFBmbFctLVI3Z2NKal9FVFQ1LXBKdEw1MDNnUUh2QjRQSXpwTEFoeFBEZnBFejIxcXRONEJ0dmgtWm5GcFF0SnRQSTNycjdmQVoxTFBVRVFpOXNJWXlK?oc=5",
+      "date": "2027-01-01"
     },
     {
       "title": "３メガバンク、ＡＴＭ共用化頓挫 みずほ合流見送り、流通系と連携",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11NU5qZ1pTdDJCX3dkdTBoODhKcGl5MkQwNURBbnE4T3lJbmUxNHI4Ul8yZE10ZHJNT3hwRTM1Snk5TWg5RjBva2lVc3BnVEVWMF9ZYTZya1pyUmtBRnctTlBpQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HdjRfaHMtMk9lRmh0M0paLWZZVWVCa2x3QkdtRlJsWDl4a05leTg3dnpaWXAzaGI1ZzI0d041QWZkWlpxM245bnVHV3BiRU9Zc2U4Z0FfUmd6SFkt?oc=5",
       "date": "2026-12-31"
     },
     {
@@ -101,7 +146,7 @@
       "date": "2026-12-31"
     }
   ],
-  "建設・資材": [],
+  "不動産": [],
   "機械": [
     {
       "title": "2026年11月分工作機械受注総額は2,003.1億円",
