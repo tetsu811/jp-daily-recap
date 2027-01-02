@@ -1,8 +1,19 @@
 {
-  "電気・ガス": [
+  "情報通信・サービスその他": [],
+  "エネルギー資源": [
     {
-      "title": "中国電力(株)【CGKEY】：株価・株式情報",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzUWI1Ymc3dzZBTE12Y0VoQXRCUkJVZWw1TnkwRWdiRlRVb1FNWjltR1lmMHhuZURBZTh3ZExfYTRwVEd5VUtrTmt6ZVBMd0Rx?oc=5",
+      "title": "トランプ大統領、イランへの新たな空爆を命令 ブレント原油の時間外取引が一時5%超上昇",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZUxWWV94QnE2T0Z6Y2NQNExZRHY4YzZhWjFJZU9jaTZUVHBWcEVyMWRQTWp5V0x3MUxaaUtSZnFBWHhCMW9yeVQ1ZWw5N0lmV1o0QWMyNkVRRExGZUpWbXhrZkxMQUVZTlZSQnM0SHlRWnhz?oc=5",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "米エネルギー株、AI株を圧倒…イランへの大規模空爆を受け、今年も「石油株」を組み入れるべきか",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51WUpSby1RVjRpc2lQMDF2cHJPeHlPZWkyOGdDeGhnXzdmR1hna3A0Y2NZa1dpTkdyWkxyYTRPMkpsd1FIYjY3M3FwMEtaSTk0SmRn?oc=5",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "原油先物急伸、北海ブレント7％高 米のイラン攻撃再開を警戒 | ロイター",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQal9mQWY2bVFQWnVvdm9aOXlaQ2pUMFdmdEhVbFBWbmQ4VDVKd3BoZnlsNnpFbHlhQV9SWVhjSmxRMk5vNzFvc3loMmhXaUtWY1ZKUmlPM1JEZWRKRUt1X2M1S2dZek5UUDBxcjdYOVlIOEVtSDlWVzB0QTFGQTJRYmtzNA?oc=5",
       "date": "2027-01-01"
     }
   ],
@@ -18,111 +29,54 @@
       "date": "2027-01-01"
     }
   ],
-  "情報通信・サービスその他": [],
-  "自動車・輸送機": [
+  "運輸・物流": [],
+  "小売": [
     {
-      "title": "トランプ氏の中国車15年輸入禁止で注目の米自動車株3銘柄",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLR2xYd29pRmlJUXFDYjk3aUtPVlFOUlpBV1p0X1FOdG5xWTV2bEFSRUh5cVlXaEdfTndoYV84M3dhZVBfSHo3WURkSG9oVkE1UGZ5UWcwM25Nb1phTGtYTXZR?oc=5",
-      "date": "2027-01-01"
+      "title": "最後の初売り…閉店予定の大型店は 百貨店「空白予備」は16県（朝日新聞）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMEIyRUpfSmZoUjNhSGd2WTBhdzVYU01RZmVwa0pva0JhbDREU0xfRGF5aEFhaGhJNGtBNm9pZTVIQ1JxRVNaeVQ2TU9LU3U4MEFacWd0T1NURmZFR05mRnFUYTI3QmR6alVzMnNHVW1SclNreUJ0emJxWkN0MVk?oc=5",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "関西でも初売り始まる 近鉄百貨店は羊毛セーターや横浜園芸博グッズ",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaUUJ4c0FUTDBIdWY0MGdJV1psVGJid0VBX0puSEFYMEItdlRlQVJRLUxTZHhlNU9xZ01iVGhjbTFCb1cxSTRhNTllalRIN09uSEdwUy1JN0tHaUwtWEE3TnZYV295YzVxTGdCaw?oc=5",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "[TKUニュース 27.01.02 12:00 ] 熊本市の鶴屋百貨店で初売り 多くの買い物客でにぎわう",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2LU5lVmM1OXpia28yUHhpcnhmYVJzNjlCOUZtYkJiRDlQQThpVHBQQjNmVG1KLWFNYlZ2ZHNTR2U0bEFBSDkydEVlN1pTXzNXdEpCMkRpUERjcVlhQ21tM2RzWQ?oc=5",
+      "date": "2027-01-02"
     }
   ],
-  "運輸・物流": [
-    {
-      "title": "【2027年あけましておめでとう号】青春鉄道（株）｜カドコミ (コミックウォーカー)",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5NbEpLcEJpTS1TMmRrUGswSmROWkhIaW5pUW1Xcmx3MHNDUkJDVFpZWDVTOUgwak5fMFh3?oc=5",
-      "date": "2027-01-01"
-    }
-  ],
+  "電気・ガス": [],
   "商社・卸売": [
     {
       "title": "AmovaETF 日経商社株トップ10【717A】：株価・株式情報（夜間PTS含む）",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5UTBGV0JzX0dfb1poVTdYbmtTYU9LQW9VdGhiQ0lwTl9saTBJT0ttc2tiT0lBUkUxTmQ5UjFGS2pxNVA4X3JzYVJHOTRBOC1uU2c?oc=5",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "三菱商事・中西社長がファンドと総合商社3つの違いを熱弁「単なる集合じゃない」、過去最高益1.2兆円へ飛躍する原動力の正体",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05V2xBdDNsYTRZMk43NTQtNTdia3Q3czNUamdtQi1FQVFMNHRwa3V1RVJhejN1MTEzV21ZTVlsZTdmVXNnY0VGaE1sbEg?oc=5",
       "date": "2027-01-01"
     },
     {
       "title": "「2028年卒 秋冬期 就職人気企業ランキング」発表。最上位校生の43.9%が総合商社を志望、豊田通商・双日・兼松などが躍進し、\"商社人気\"が5大商社以外にも広がる",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxY3owWkJQN3ZiSmtHYkw3aGFXTU0zNVU2Mm9DQjkwWjlDMmZ5TzRON0RFZGF4S05YV0pTZWtyR0xEa2lZUmV3OUFaeG1yRkk2Y3VrTEJseU85RTlNVklXWkl5UTNYVFhUN2V3?oc=5",
       "date": "2027-01-01"
-    },
-    {
-      "title": "三菱商事・中西社長がファンドと総合商社3つの違いを熱弁「単なる集合じゃない」、過去最高益1.2兆円へ飛躍する原動力の正体",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05V2xBdDNsYTRZMk43NTQtNTdia3Q3czNUamdtQi1FQVFMNHRwa3V1RVJhejN1MTEzV21ZTVlsZTdmVXNnY0VGaE1sbEg?oc=5",
-      "date": "2027-01-01"
     }
   ],
-  "エネルギー資源": [
-    {
-      "title": "原油先物急伸、北海ブレント7％高 米のイラン攻撃再開を警戒 | ロイター",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQal9mQWY2bVFQWnVvdm9aOXlaQ2pUMFdmdEhVbFBWbmQ4VDVKd3BoZnlsNnpFbHlhQV9SWVhjSmxRMk5vNzFvc3loMmhXaUtWY1ZKUmlPM1JEZWRKRUt1X2M1S2dZek5UUDBxcjdYOVlIOEVtSDlWVzB0QTFGQTJRYmtzNA?oc=5",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "原油急騰でエクソン株が一時上昇、だが自社株買いは原油ではなく計画に従う",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IdWFyS1VLdko5ZzExYVNGWFFORnFMMlZWWWo2am1ZTklkNU5LSXBTNmpUb1JLOFU4S0lFN19KYnMyY3JZakZWWmpqVFUxcy1vUmxNNnBMaGM0TGppQVN1RjYzbWJvZThQYWcwZVAzNE14MUpR?oc=5",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "原油は５．９１％高＝ＮＹ原油終値",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RbVhkSTl1NTZKOWtjdjJpQktWWjdaWFB5UElGUFFvN0l4bTdIWWc3aTJXWkVxN3JZTEFJV3lkc0dNeGIyRVBVSA?oc=5",
-      "date": "2027-01-01"
-    }
-  ],
-  "小売": [
-    {
-      "title": "2027年にオープン＆営業終了予定の商業施設・百貨店まとめ",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Oa2VqMDdxVTJZWW1YTFpVYTRpSFE1TGsxSkRRUXRtYXh4TmY1Y1l2MkJFbFB3aEdPbkVFaFMzZjlNN3VJVndZUGxBME9EbzZ2RW5CRHNvcXFzZkN1VlRFR2FLZnNuT28?oc=5",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "【ランコム】2027年の幕開けを祝う「ニューイヤー ビューティー フォーチューン」を全国百貨店カウンターにて開催。期間限定：2027年1月1日(金)～1月24日(日)",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52N1VCZ1Q0bTQ0WTV2SmVKZXpQa2ExMnZPQzhBZjdtVlpvaUZuVTRMVjNtTHNQdVZZVUhVemZfRV9qd0o4a1VzZzFTVUhLV0NpN0VGR0FzdlE0ZE53Q3FicW1hbkhUZWNOdk1R?oc=5",
-      "date": "2027-01-01"
-    }
-  ],
+  "自動車・輸送機": [],
   "食品": [],
-  "建設・資材": [
+  "医薬品": [
     {
-      "title": "新春TOPインタビュー2027・ゼネコン(5)竹中工務店 丁野成人(ちょうの・しげと社長)",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xNGxqWDAzd08zeXdqWHlrYThCN1UyTmlCcUMycDBGZmJVSFI4a21kYWJydjVmZmdRR3RBcjd1dGFNQ1JYaUgyM094VmNIbUhlMjFLd1pMUUk?oc=5",
-      "date": "2027-01-01"
+      "title": "製薬株、割高感の中で迎える2027年―特許切れと肥満症薬の後発品が重荷",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxNEs2MTdSdXd2TWhSVXB3SDhyQ3BmRHBKdWxta2RRWmx3bWNOZktjYm0zbTNCNlVpY3YyQXA2cXNFY0ZsaFdCRkM4bTJ1cUo3TlVjbGdwMTl0bFRmMlB2ZVFtQdIBaEFVX3lxTE5KdVlyaVlKcXdyMVpqVGVOTzNYcms1S0l3cFpOOGR1bi1kaDh1bUFma3loeDlwOXhpQ2ZhUkNCOTFwb0V5c2dBY3dLNGxMa2UzMlV5QVlQUmllQzN0T0ZhVExUal9QNm5a?oc=5",
+      "date": "2027-01-02"
     },
     {
-      "title": "新春TOPインタビュー2027・ゼネコン(3)大林組 佐藤俊美(さとう・としみ)社長",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kMm5Sc3dfamoxMFplSGhFcV9DV05kSnNhQ2toTk5xcW93SW5zQk5YTTBEUUl6S2hfZlZTcmIwY29GLVVSWlVoZUh1QnV3YjNKSlZLSVJyc0I?oc=5",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "新春TOPインタビュー2027・ゼネコン(1)鹿島 桐生雅文(きりゅう・まさふみ)社長",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13a2JGM2d5Q3NUZkJDZzJxSE91ZWw0TWNNNVJxaWxGVnZJNDFqdGYwVzRlOVhyY0pualp0WHNRM2lMTXMzYXltMkVPaXdjNF9qdW1PbU1wOTA?oc=5",
-      "date": "2027-01-01"
-    }
-  ],
-  "医薬品": [],
-  "不動産": [
-    {
-      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
-      "date": "2027-01-01"
-    }
-  ],
-  "鉄鋼・非鉄": [],
-  "銀行": [
-    {
-      "title": "中国A株銀行株の2026年総括：上場42行の約8割が上昇、青島銀行が51%高で首位",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aWHZ3NVVGcDl1eXRwdnZsckE1cVl5RFBmbFctLVI3Z2NKal9FVFQ1LXBKdEw1MDNnUUh2QjRQSXpwTEFoeFBEZnBFejIxcXRONEJ0dmgtWm5GcFF0SnRQSTNycjdmQVoxTFBVRVFpOXNJWXlK?oc=5",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "3メガバンク・2大証券、2027年のデジタル金融戦略──実証から実用化へ（NADA NEWS）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TZWhBeE1tbGJhVEliUzVjZVJwaDNWZGFEcWljLUZkN3lkLUJQOXVHdGplRlQ4QUFkTVg4dzM5ZXEwMGtVcmx0NFZtak5sRVFlWFBETGVPVXp3clFnc0VRUjFhaGJxd19LajBPalJZVUhxdGluV3BfQTVkczdzZEU?oc=5",
-      "date": "2027-01-01"
-    }
-  ],
-  "素材・化学": [
-    {
-      "title": "三井化学(株)【MITUY】：株価・株式情報",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vQzdlT3o4WS0yX3gydW45VWVUNHRUcnhGSzRvYjVselI2TXdzY25zUE1rQ0ZBS2hEUzNvSi1ESnE1NFhZTW1OYkxaQnhCTDZC?oc=5",
-      "date": "2027-01-01"
+      "title": "[写真]製薬株、割高感の中で迎える2027年―特許切れと肥満症薬の後発品が重荷",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wRVRyamszWlZqM19mUWowR21ueU05YWRxWUhodUl5S2xjQmVKYVR1V0IxWFQ4RTRFendXWUdsNXhmcHBxeUpZY0cxMVFMNmFkbGJRWA?oc=5",
+      "date": "2027-01-02"
     }
   ],
   "電機・精密": [
@@ -132,16 +86,42 @@
       "date": "2027-01-01"
     },
     {
-      "title": "半導体株は好決算でも売られる…ファンドマネージャーが11月にすぐ買わなかった理由と、銘柄ごとに変える「買い時」の目安",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3FvMXBkR1hlOHVKa0NEaGdvRHZNZjhXWTh3UG14M2dkY3U5RWFuVi10MEhrdUxUVVZubDBzMDBBcWVpN2xfaUdGR3d6cXQwT1JOZnVObjVBRDNkaWo5T29XdDgyQTNnMUd1cWkwcEVuRkJoeEJCRHpQWFE3VmdKT1ptLWdVOVMxSmsyVmdn?oc=5",
+      "title": "【日本市況】162円後半で円膠着、介入警戒－半導体株高い、債券下落 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVlpSMDRSWFk2QllQbHVrS0VPRk1OenpFc0hnZHFOSUM3LVdFSmtJa2lFMWFCLTc4bVpfZHQ0anlPazVTR3EyQTEtc1ZCc3JBYk1ISkNNbExTcE5WYy00VThtbEtsMWZmVlh6bVViMVFsOVVzWHJvNlBuNl9fMlRxVmZIZmNtSjA?oc=5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "中国半導体株はなお割高、国産装置への過剰支出が重荷に―モーニングスター",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aZkh1a3ItNUJVYUR3MFBycGMtYmpWRzd1YnhOYTJoR3hXUWhtQUdkU3dkTkNhQmU5SE1FT2NSUzNmRHRCaVVWb3ZDM1ZSNDdydklWaG1PVHltMUJKQ1lmeUZ0Z9IBaEFVX3lxTFBVNTQwU3JJWkVxclhGWGFrcFI5UWpLRnl4V1BZNnlzOWdzZHFIMGZtYUx1QmNnQ3Fobld5VVdKTWUtb2xLQkVXS2hxVXpuTUpjbzNRdEZBLVlMd0VZLUJzTFBmRjFZRC1w?oc=5",
+      "date": "2027-01-02"
+    }
+  ],
+  "素材・化学": [],
+  "不動産": [
+    {
+      "title": "(NEXT FUNDS)東証REIT指数連動型上場投信【1343】：株価・株式情報（夜間PTS含む）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cmY3bkVRNUR2Q09qLUdtTTNtM0Q2QkxxOXo1SlVhTDRCYnZNUDkyMmNERXc5RHFUYks5LUo4VFVLQ1MzOFJkTmdDa2hlWG5YZ2c?oc=5",
       "date": "2027-01-01"
     }
   ],
-  "機械": [
+  "建設・資材": [
     {
-      "title": "2026年11月分工作機械受注総額は2,003.1億円",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56VWxYU0Y4dU1ldmtFNHdlaS1XSXhQVkZESG1FekJXVDYtTFM5c3FfQjJNWGxpNjkwRHZjRmhZekNqWVZVT2hpVFlR?oc=5",
+      "title": "ゼネコン・不動産 建設費高騰の呪縛",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aaXhSVldlb016akdfd1QyeG9JQXJMcE9OZ292Q2ZCR1Q3WVJSMlk0NEJvY2l2UFhxMkppR3VmbWYxZ1p2d1VBcXR5eGM1N09Oa0tNMl9HaXI?oc=5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "新春TOPインタビュー2027・ゼネコン(5)竹中工務店 丁野成人(ちょうの・しげと社長)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xNGxqWDAzd08zeXdqWHlrYThCN1UyTmlCcUMycDBGZmJVSFI4a21kYWJydjVmZmdRR3RBcjd1dGFNQ1JYaUgyM094VmNIbUhlMjFLd1pMUUk?oc=5",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "新春TOPインタビュー2027・ゼネコン(1)鹿島 桐生雅文(きりゅう・まさふみ)社長",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13a2JGM2d5Q3NUZkJDZzJxSE91ZWw0TWNNNVJxaWxGVnZJNDFqdGYwVzRlOVhyY0pualp0WHNRM2lMTXMzYXltMkVPaXdjNF9qdW1PbU1wOTA?oc=5",
       "date": "2027-01-01"
     }
-  ]
+  ],
+  "鉄鋼・非鉄": [],
+  "銀行": [],
+  "機械": []
 }
